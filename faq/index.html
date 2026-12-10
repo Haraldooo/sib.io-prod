@@ -29,13 +29,25 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
+      "@type": "Organization",
       "@id": "https://sib.io/#organization",
       "name": "sib.io",
-      "alternateName": ["sib.io IT-Consulting", "Harald Öhl IT-Consulting"],
+      "alternateName": [
+        "sib.io IT-Consulting",
+        "Harald Öhl IT-Consulting"
+      ],
       "description": "IT-Beratung und Softwareentwicklung aus Ulm für den Mittelstand: individuelle Software, KI-Lösungen, IT-Infrastruktur, IT-Sicherheit und Schulungen.",
+      "slogan": "simple is better, small is beautiful",
       "url": "https://sib.io/",
-      "logo": "https://sib.io/assets/logos/sib_wordmark.svg",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://sib.io/#logo",
+        "url": "https://sib.io/assets/sib-logo.png",
+        "contentUrl": "https://sib.io/assets/sib-logo.png",
+        "width": 440,
+        "height": 134,
+        "caption": "sib.io"
+      },
       "image": "https://sib.io/og-card.png",
       "email": "hallo@sib.io",
       "telephone": "+49-731-14112113-0",
@@ -43,8 +55,8 @@
       "foundingDate": "2006",
       "founder": {
         "@type": "Person",
-        "name": "Harald Öhl",
-        "jobTitle": "Inhaber und IT-Consultant"
+        "@id": "https://sib.io/#harald-oehl",
+        "name": "Harald Öhl"
       },
       "address": {
         "@type": "PostalAddress",
@@ -55,46 +67,156 @@
         "addressCountry": "DE"
       },
       "location": {
-        "@type": "Place",
-        "name": "sib.io Büro Ulm",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Judenhof 1",
-          "postalCode": "89073",
-          "addressLocality": "Ulm",
-          "addressRegion": "Baden-Württemberg",
-          "addressCountry": "DE"
-        }
+        "@id": "https://sib.io/#localbusiness"
       },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+49-731-14112113-0",
+          "email": "hallo@sib.io",
+          "availableLanguage": [
+            "de"
+          ],
+          "areaServed": "DE"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Mobil",
+          "telephone": "+49-170-8322979",
+          "availableLanguage": [
+            "de"
+          ]
+        }
+      ],
       "areaServed": [
-        { "@type": "City", "name": "Ulm" },
-        { "@type": "City", "name": "Neu-Ulm" },
-        { "@type": "Country", "name": "Deutschland" },
+        {
+          "@type": "City",
+          "name": "Ulm"
+        },
+        {
+          "@type": "City",
+          "name": "Neu-Ulm"
+        },
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        },
         "International (remote)"
       ],
       "knowsAbout": [
-        "IT-Beratung", "Individuelle Softwareentwicklung", "Webentwicklung",
-        "KI-Integration", "Retrieval-Augmented Generation (RAG)", "KI-Modell-Fine-Tuning",
-        "IT-Sicherheit", "Cloud-Migration", "Microsoft 365", "Google Workspace",
-        "Backup und Recovery", "Netzwerk und Firewall", "Schnittstellen und APIs",
-        "Automatisierung", "IT-Schulungen",
-        "Informationssicherheits-Managementsystem (ISMS)", "ISO/IEC 27001"
+        "IT-Beratung",
+        "Individuelle Softwareentwicklung",
+        "Webentwicklung",
+        "KI-Integration",
+        "Retrieval-Augmented Generation (RAG)",
+        "KI-Modell-Fine-Tuning",
+        "IT-Sicherheit",
+        "Cloud-Migration",
+        "Microsoft 365",
+        "Google Workspace",
+        "Backup und Recovery",
+        "Netzwerk und Firewall",
+        "Schnittstellen und APIs",
+        "Automatisierung",
+        "IT-Schulungen",
+        "Informationssicherheits-Managementsystem (ISMS)",
+        "ISO/IEC 27001"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
+        "@id": "https://sib.io/#leistungen",
         "name": "Leistungsmodule von sib.io",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.operate", "description": "IT-Infrastruktur und Cloud" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.secure", "description": "IT-Sicherheit und Cybersecurity" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.consult", "description": "IT-Beratung und digitale Transformation" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.automate", "description": "Web-, Software- und KI-Entwicklung" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.amplify", "description": "Digitale Außenwirkung" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "sib.school", "description": "Schulungen zu IT-Sicherheit, Microsoft 365, Datenschutz, IT-Grundlagen und KI", "url": "https://sib.io/schulungen/" } }
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-operate",
+              "name": "sib.operate – Infrastruktur & Cloud",
+              "description": "Hardware, Software und Netzwerke: moderne IT-Infrastrukturen, die Arbeitsprozesse erleichtern und Wachstum ermöglichen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-secure",
+              "name": "sib.secure – IT-Sicherheit & Cyber-Security",
+              "description": "Umfassende Sicherheitskonzepte zum Schutz von Daten und Systemen vor aktuellen Bedrohungen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-consult",
+              "name": "sib.consult – IT-Beratung",
+              "description": "Bedarfsanalyse und digitale Transformation: von der Analyse des Ist-Zustands über Beratung zu IT-Trendthemen bis zur Begleitung neuer Systeme bis zum Go-live.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-automate",
+              "name": "sib.automate – Web-, Software- & KI-Entwicklung",
+              "description": "Maßgeschneiderte Software- und Weblösungen sowie KI-Lösungen: Use-Case-Identifikation, Datenvorbereitung, Entwicklung und Systemintegration bis zur unternehmensweiten KI-Strategie.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-amplify",
+              "name": "sib.amplify – Digitale Außenwirkung",
+              "description": "Strategie und Umsetzung der digitalen Präsenz für Kundengewinnung und nachhaltiges Wachstum.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/schulungen/#service",
+              "name": "sib.school – Schulungen",
+              "description": "Praxisnahe Schulungen zu IT-Sicherheit & Awareness, Microsoft 365, Datenschutz, IT-Grundlagen und KI-Anwendung – vor Ort, online oder inhouse in Ulm.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              },
+              "url": "https://sib.io/schulungen/"
+            }
+          }
         ]
       },
       "sameAs": [
-        "https://www.linkedin.com/company/sib-io/"
+        "https://www.linkedin.com/company/sib-io/",
+        "https://share.google/rxdjIinaKrVUH0BBe"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sib.io/#website",
+      "url": "https://sib.io/",
+      "name": "sib.io",
+      "inLanguage": "de-DE",
+      "publisher": {
+        "@id": "https://sib.io/#organization"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -111,7 +233,7 @@
       "name": "Häufig gestellte Fragen (FAQ) | sib.io",
       "description": "Antworten rund um IT-Beratung, Softwareentwicklung, KI-Lösungen, IT-Sicherheit und Schulungen bei sib.io in Ulm.",
       "inLanguage": "de-DE",
-      "isPartOf": { "@id": "https://sib.io/#organization" },
+      "isPartOf": { "@id": "https://sib.io/#website" },
       "about": { "@id": "https://sib.io/#organization" },
       "breadcrumb": { "@id": "https://sib.io/faq/#breadcrumb" },
       "mainEntity": { "@id": "https://sib.io/faq/#faq" },
@@ -347,7 +469,7 @@
           "name": "Bietet sib.io auch Schulungen für Mitarbeitende und ganze Abteilungen an?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "<p>Ja. <a href="https://sib.io/schulungen/">sib.school</a> schult einzelne Mitarbeitende, Teams und ganze Abteilungen – von Einsteigern bis zu Power-Usern und Führungskräften. Typische Themen sind:</p><ul><li><strong>KI im Arbeitsalltag:</strong> Prompting, sinnvolle Einsatzfelder, Grenzen und der sichere Umgang mit Unternehmensdaten</li><li><strong>Microsoft 365 und Google Workspace:</strong> effizient zusammenarbeiten, statt Dateien per Mail hin- und herzuschicken</li><li><strong>IT-Sicherheit und Datenschutz:</strong> Phishing erkennen, Passwörter und Mehr-Faktor-Authentifizierung, Umgang mit personenbezogenen Daten</li><li><strong>IT-Grundlagen:</strong> für alle, die sich im digitalen Arbeitsalltag sicherer fühlen möchten</li></ul><p>Weil wir die IT vieler Kunden selbst betreuen, schulen wir nicht an Beispiel-Umgebungen, sondern an Ihren echten Systemen und Abläufen. Unser Anspruch: Mitarbeitende „mitnehmen statt überrumpeln“.</p>"
+            "text": "<p>Ja. <a href='https://sib.io/schulungen/'>sib.school</a> schult einzelne Mitarbeitende, Teams und ganze Abteilungen – von Einsteigern bis zu Power-Usern und Führungskräften. Typische Themen sind:</p><ul><li><strong>KI im Arbeitsalltag:</strong> Prompting, sinnvolle Einsatzfelder, Grenzen und der sichere Umgang mit Unternehmensdaten</li><li><strong>Microsoft 365 und Google Workspace:</strong> effizient zusammenarbeiten, statt Dateien per Mail hin- und herzuschicken</li><li><strong>IT-Sicherheit und Datenschutz:</strong> Phishing erkennen, Passwörter und Mehr-Faktor-Authentifizierung, Umgang mit personenbezogenen Daten</li><li><strong>IT-Grundlagen:</strong> für alle, die sich im digitalen Arbeitsalltag sicherer fühlen möchten</li></ul><p>Weil wir die IT vieler Kunden selbst betreuen, schulen wir nicht an Beispiel-Umgebungen, sondern an Ihren echten Systemen und Abläufen. Unser Anspruch: Mitarbeitende „mitnehmen statt überrumpeln“.</p>"
           }
         },
         {
