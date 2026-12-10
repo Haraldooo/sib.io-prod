@@ -28,126 +28,353 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": "https://sib.io",
-  "name": "sib.io",
-  "alternateName": ["sib.io — Inhaber Harald Öhl", "Harald Öhl IT-Consulting"],
-  "image": "https://sib.io/og-card.png",
-  "logo": "https://sib.io/assets/logos/sib_square-image-logo.svg",
-  "url": "https://sib.io",
-  "sameAs": [
-    "https://www.linkedin.com/company/sib-io/",
-    "https://share.google/rxdjIinaKrVUH0BBe"
-  ],
-  "slogan": "IT-Beratung und KI-Lösungen aus Ulm",
-  "vatID": "DE253147210",
-  "telephone": [
-    "+49731141121130",
-    "+491708322979"
-  ],
-  "email": "hallo@sib.io",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "Auf der Insel 2",
-    "addressLocality": "Ulm",
-    "postalCode": "89073",
-    "addressCountry": "DE"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "48.3974",
-    "longitude": "9.9929"
-  },
-  "description": "Ihr IT-Partner in Ulm. Wir entwickeln individuelle Software, programmieren spezifische KI-Lösungen und begleiten & beraten KMUs bei ihrer IT-Infrastruktur und IT-Sicherheit.",
-  "priceRange": "€€€",
-  "openingHoursSpecification": {
-    "@type": "OpeningHoursSpecification",
-    "dayOfWeek": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday"
-    ],
-    "opens": "09:00",
-    "closes": "17:00"
-  },
-  "areaServed": {
-    "@type": "GeoCircle",
-    "geoMidpoint": {
-      "@type": "GeoCoordinates",
-      "latitude": "48.3974",
-      "longitude": "9.9929"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sib.io/#organization",
+      "name": "sib.io",
+      "alternateName": [
+        "sib.io IT-Consulting",
+        "Harald Öhl IT-Consulting"
+      ],
+      "description": "IT-Beratung und Softwareentwicklung aus Ulm für den Mittelstand: individuelle Software, KI-Lösungen, IT-Infrastruktur, IT-Sicherheit und Schulungen.",
+      "slogan": "simple is better, small is beautiful",
+      "url": "https://sib.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://sib.io/#logo",
+        "url": "https://sib.io/assets/sib-logo.png",
+        "contentUrl": "https://sib.io/assets/sib-logo.png",
+        "width": 440,
+        "height": 134,
+        "caption": "sib.io"
+      },
+      "image": "https://sib.io/og-card.png",
+      "email": "hallo@sib.io",
+      "telephone": "+49-731-14112113-0",
+      "vatID": "DE253147210",
+      "foundingDate": "2006",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://sib.io/#harald-oehl",
+        "name": "Harald Öhl"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Auf der Insel 2",
+        "postalCode": "89073",
+        "addressLocality": "Ulm",
+        "addressRegion": "Baden-Württemberg",
+        "addressCountry": "DE"
+      },
+      "location": {
+        "@id": "https://sib.io/#localbusiness"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+49-731-14112113-0",
+          "email": "hallo@sib.io",
+          "availableLanguage": [
+            "de"
+          ],
+          "areaServed": "DE"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Mobil",
+          "telephone": "+49-170-8322979",
+          "availableLanguage": [
+            "de"
+          ]
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ulm"
+        },
+        {
+          "@type": "City",
+          "name": "Neu-Ulm"
+        },
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        },
+        "International (remote)"
+      ],
+      "knowsAbout": [
+        "IT-Beratung",
+        "Individuelle Softwareentwicklung",
+        "Webentwicklung",
+        "KI-Integration",
+        "Retrieval-Augmented Generation (RAG)",
+        "KI-Modell-Fine-Tuning",
+        "IT-Sicherheit",
+        "Cloud-Migration",
+        "Microsoft 365",
+        "Google Workspace",
+        "Backup und Recovery",
+        "Netzwerk und Firewall",
+        "Schnittstellen und APIs",
+        "Automatisierung",
+        "IT-Schulungen",
+        "Informationssicherheits-Managementsystem (ISMS)",
+        "ISO/IEC 27001"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "@id": "https://sib.io/#leistungen",
+        "name": "Leistungsmodule von sib.io",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-operate",
+              "name": "sib.operate – Infrastruktur & Cloud",
+              "description": "Hardware, Software und Netzwerke: moderne IT-Infrastrukturen, die Arbeitsprozesse erleichtern und Wachstum ermöglichen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-secure",
+              "name": "sib.secure – IT-Sicherheit & Cyber-Security",
+              "description": "Umfassende Sicherheitskonzepte zum Schutz von Daten und Systemen vor aktuellen Bedrohungen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-consult",
+              "name": "sib.consult – IT-Beratung",
+              "description": "Bedarfsanalyse und digitale Transformation: von der Analyse des Ist-Zustands über Beratung zu IT-Trendthemen bis zur Begleitung neuer Systeme bis zum Go-live.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-automate",
+              "name": "sib.automate – Web-, Software- & KI-Entwicklung",
+              "description": "Maßgeschneiderte Software- und Weblösungen sowie KI-Lösungen: Use-Case-Identifikation, Datenvorbereitung, Entwicklung und Systemintegration bis zur unternehmensweiten KI-Strategie.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-amplify",
+              "name": "sib.amplify – Digitale Außenwirkung",
+              "description": "Strategie und Umsetzung der digitalen Präsenz für Kundengewinnung und nachhaltiges Wachstum.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/schulungen/#service",
+              "name": "sib.school – Schulungen",
+              "description": "Praxisnahe Schulungen zu IT-Sicherheit & Awareness, Microsoft 365, Datenschutz, IT-Grundlagen und KI-Anwendung – vor Ort, online oder inhouse in Ulm.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              },
+              "url": "https://sib.io/schulungen/"
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/sib-io/",
+        "https://share.google/rxdjIinaKrVUH0BBe"
+      ]
     },
-    "geoRadius": "100000"
-  },
-  "knowsAbout": [
-    "IT Infrastructure",
-    "Cloud Computing",
-    "IT Security",
-    "CRM Systems",
-    "Software Development",
-    "Microsoft 365",
-    "Google Workspace",
-    "AI Solutions",
-    "Online Marketing",
-    "SEO"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "IT Services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "IT-Infrastruktur & Cloud",
-          "description": "Ihr IT-Partner in Ulm. Wir entwickeln individuelle Software, programmieren spezifische KI-Lösungen und begleiten & beraten KMUs bei ihrer IT-Infrastruktur und IT-Sicherheit."
-        }
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://sib.io/#localbusiness",
+      "name": "sib.io",
+      "description": "IT-Beratung, Individualsoftware und KI-Entwicklung in Ulm. sib.io begleitet kleine und mittelständische Unternehmen bei IT-Infrastruktur, IT-Sicherheit, Softwareentwicklung, KI-Lösungen und Schulungen.",
+      "url": "https://sib.io/",
+      "image": [
+        "https://sib.io/og-card.png",
+        "https://sib.io/assets/sib-logo.png"
+      ],
+      "logo": {
+        "@id": "https://sib.io/#logo"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "IT-Sicherheit",
-          "description": "Umfassende Sicherheitskonzepte zum Schutz Ihrer Daten und IT-Systeme. Cyber Security"
-        }
+      "telephone": "+49-731-14112113-0",
+      "email": "hallo@sib.io",
+      "priceRange": "€€€",
+      "currenciesAccepted": "EUR",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Judenhof 1",
+        "postalCode": "89073",
+        "addressLocality": "Ulm",
+        "addressRegion": "Baden-Württemberg",
+        "addressCountry": "DE"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "IT-Beratung",
-          "description": "Ihr IT-Partner in Ulm. Wir entwickeln individuelle Software, programmieren spezifische KI-Lösungen und begleiten & beraten KMUs bei ihrer IT-Infrastruktur und IT-Sicherheit."
-        }
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 48.3974,
+        "longitude": 9.9929
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Web- & Software-Entwicklung",
-          "description": "Maßgeschneiderte IT-Lösungen für Ihre Anforderungen"
+      "hasMap": "https://share.google/rxdjIinaKrVUH0BBe",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "17:00"
         }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ulm"
+        },
+        {
+          "@type": "City",
+          "name": "Neu-Ulm"
+        },
+        {
+          "@type": "GeoCircle",
+          "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 48.3974,
+            "longitude": 9.9929
+          },
+          "geoRadius": 100000
+        }
+      ],
+      "parentOrganization": {
+        "@id": "https://sib.io/#organization"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Schulungen",
-          "description": "Schulungen für Mitarbeiter zu IT-Sicherheit, Datenschutz, Software und KI-Anwendung",
-          "url": "https://sib.io/schulungen/"
+      "employee": [
+        {
+          "@id": "https://sib.io/#harald-oehl"
+        },
+        {
+          "@id": "https://sib.io/#eva-maria-kast"
+        },
+        {
+          "@id": "https://sib.io/#onenkala-kuechle"
         }
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://sib.io/#leistungen"
       },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Digitale Außenwirkung",
-          "description": "Strategie und Umsetzung zur digitalen Präsenz und Kundengewinnung"
-        }
+      "sameAs": [
+        "https://share.google/rxdjIinaKrVUH0BBe",
+        "https://www.linkedin.com/company/sib-io/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sib.io/#website",
+      "url": "https://sib.io/",
+      "name": "sib.io",
+      "inLanguage": "de-DE",
+      "publisher": {
+        "@id": "https://sib.io/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sib.io/#webpage",
+      "url": "https://sib.io/",
+      "name": "sib.io | IT-Beratung aus Ulm",
+      "description": "Ihr IT-Partner in Ulm. Wir entwickeln individuelle Software, programmieren spezifische KI-Lösungen und begleiten & beraten KMUs bei ihrer IT-Infrastruktur und IT-Sicherheit.",
+      "inLanguage": "de-DE",
+      "isPartOf": {
+        "@id": "https://sib.io/#website"
+      },
+      "about": {
+        "@id": "https://sib.io/#organization"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://sib.io/og-card.png",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sib.io/#harald-oehl",
+      "name": "Harald Öhl",
+      "jobTitle": "Inhaber | IT-Consultant",
+      "image": "https://sib.io/assets/harald-oehl-2x.jpg",
+      "worksFor": {
+        "@id": "https://sib.io/#organization"
+      },
+      "workLocation": {
+        "@id": "https://sib.io/#localbusiness"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/haraldooo/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sib.io/#eva-maria-kast",
+      "name": "Eva-Maria Kast",
+      "jobTitle": "IT- & Marketing Consultant",
+      "image": "https://sib.io/assets/eva-maria-kast-2x.jpg",
+      "worksFor": {
+        "@id": "https://sib.io/#organization"
+      },
+      "workLocation": {
+        "@id": "https://sib.io/#localbusiness"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/eva-maria-kast-323b3020b/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sib.io/#onenkala-kuechle",
+      "name": "Onenkala Küchle",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Customer Marketing",
+      "image": "https://sib.io/assets/onenkala-2x.jpg",
+      "worksFor": {
+        "@id": "https://sib.io/#organization"
+      },
+      "workLocation": {
+        "@id": "https://sib.io/#localbusiness"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/onenkala-k%C3%BCchle/"
+      ]
+    }
+  ]
 }
 </script>
 
