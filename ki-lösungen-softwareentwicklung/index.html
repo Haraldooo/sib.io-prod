@@ -702,6 +702,9 @@ thead th { font-size: 18px; border-bottom: 2px solid var(--color-brand-pink); }
 thead td { border-bottom: 2px solid var(--color-brand-pink); }
 tbody th { width: 220px; font-size: 18px; font-weight: 600; }
 tbody td { width: 27%; color: var(--text-secondary); }
+.legal { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 64px; margin-top: 48px; }
+.legal p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
+.legal__note { margin-top: 24px; font-size: 13px; color: var(--text-muted); }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 40px; counter-reset: s; list-style: none; }
 .flow li { counter-increment: s; }
 .flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #C72A68; color: #FFFFFF; font-weight: 700; }
@@ -714,7 +717,7 @@ tbody td { width: 27%; color: var(--text-secondary); }
   .options th, .options td { padding: 0 0 12px; border: 0; }
   .options td::before { content: attr(data-label); display: block; font-size: 14px; font-weight: 600; color: var(--text-primary); }
 }
-@media (max-width: 1024px) { .duo, .levels__grid, .flow { grid-template-columns: 1fr; } }
+@media (max-width: 1024px) { .duo, .levels__grid, .flow, .legal { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -811,7 +814,7 @@ tbody td { width: 27%; color: var(--text-secondary); }
           <p>Lösungen, die genau auf Ihre Anforderungen zugeschnitten sind.</p>
           <dl>
             <div><dt>Individualsoftware</dt><dd>Web- und Softwarelösungen, gebaut um Ihre Prozesse herum.</dd></div>
-            <div><dt>Schnittstellen und APIs</dt><dd>Ihre bestehenden Systeme arbeiten zusammen, statt nebeneinander.</dd></div>
+            <div><dt>Schnittstellen und APIs</dt><dd>Ihre bestehenden Systeme arbeiten zusammen, statt nebeneinander: zum Beispiel ERP, CRM, Microsoft 365 und SharePoint, Buchhaltung mit DATEV oder Ihr Shopsystem.</dd></div>
             <div><dt>Automatisierung</dt><dd>Wiederkehrende Abläufe laufen von selbst, auch als kleines Skript.</dd></div>
             <div><dt>Transparente Übergabe</dt><dd>Nachvollziehbar dokumentiert. Nutzungsrechte und Zugang zum Quellcode regeln wir im Vertrag.</dd></div>
           </dl>
@@ -851,6 +854,11 @@ tbody td { width: 27%; color: var(--text-secondary); }
           <tr><th scope="row">Lokales Modell</th><td data-label="Passt gut für">Besonders sensible Daten, etwa aus Gesundheit, Recht oder Finanzen</td><td data-label="Ihre Daten">Bleiben im Haus</td><td data-label="Kosten">Einmalig für Hardware, danach vor allem Strom und Wartung</td></tr>
         </tbody>
       </table>
+      <div class="legal">
+        <div><h3>DSGVO-konform</h3><p>Wir klären vorab, welche Daten wohin fließen, wer Zugriff hat und auf welcher vertraglichen Grundlage. Verarbeitet ein Anbieter personenbezogene Daten, gehört ein Auftragsverarbeitungsvertrag dazu.</p></div>
+        <div><h3>Umsetzung nach EU AI Act</h3><p>Wir bauen klare Kontrollpunkte ein, an denen Menschen prüfen und freigeben, und dokumentieren nachvollziehbar, wie die KI arbeitet und welche Daten sie nutzt.</p></div>
+      </div>
+      <p class="legal__note">Hinweis: Dies ersetzt keine Rechtsberatung.</p>
     </div>
   </section>
 
