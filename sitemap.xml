@@ -19,7 +19,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://sib.io/it-sicherheit/</loc>
+    <loc>https://sib.io/it-sicherheit-cyber-security/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
