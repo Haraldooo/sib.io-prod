@@ -583,13 +583,7 @@ h3 { font-weight: 600; font-size: 21px; line-height: 29px; letter-spacing: -0.2p
 .note__box small { display: block; margin-top: 10px; font-size: 13px; color: var(--text-muted); }
 @media (max-width: 1024px) { .note__box { grid-template-columns: 1fr; } }
 
-/* FAQ (zweispaltig, wie /faq/) */
-.sec-faq__inner { display: grid; grid-template-columns: 260px 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
-.sec-faq__intro { position: sticky; top: 2rem; }
-.sec-faq__intro .eyebrow { margin-bottom: 12px; }
-.sec-faq__intro p.lead-text { font-size: 15px; line-height: 23px; color: var(--text-muted); margin: 12px 0 0; }
-.sec-faq__intro .sec-faq__cta { margin-top: 24px; font-size: 14px; color: var(--text-muted); line-height: 1.5; }
-.sec-faq__intro .sec-faq__cta a { color: var(--text-primary); font-weight: 600; }
+/* FAQ */
 .sec-faq__item { border-bottom: 1px solid var(--border-default); }
 .sec-faq__item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; }
 .sec-faq__item summary::-webkit-details-marker { display: none; }
@@ -602,10 +596,6 @@ h3 { font-weight: 600; font-size: 21px; line-height: 29px; letter-spacing: -0.2p
 .sec-faq__item[open] .sec-faq__icon::before, .sec-faq__item[open] .sec-faq__icon::after { background: var(--text-inverse); transform: translate(-50%,-50%) rotate(180deg); }
 .sec-faq__a { padding: 0 2.5rem 24px 0; }
 .sec-faq__a p { margin: 0; font-size: 16px; line-height: 25px; color: var(--text-secondary); max-width: 68ch; }
-@media (max-width: 1024px) {
-  .sec-faq__inner { grid-template-columns: 1fr; }
-  .sec-faq__intro { position: static; margin-bottom: 8px; }
-}
 @media (max-width: 640px) { .sec-faq__a { padding-right: 0; } }
 
 /* KONTAKT (dunkle Box, wie .contact auf der Startseite) */
@@ -645,8 +635,10 @@ footer p { margin-bottom: 8px; }
 footer p:last-child { margin-top: 12px; }
 
 /* sib.secure */
-.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
-.chips li { border: 1.5px solid var(--color-brand-teal); border-radius: var(--radius-full); padding: 6px 16px; font-size: 15px; font-weight: 500; color: #FFFFFF; }
+.features { list-style: none; display: grid; grid-template-columns: repeat(2, max-content); gap: 12px 40px; margin-bottom: 40px; }
+.features li { position: relative; padding-left: 28px; font-size: 16px; line-height: 24px; font-weight: 500; color: #FFFFFF; }
+.features li::before { content: ""; position: absolute; left: 4px; top: 4px; width: 6px; height: 12px; border: solid var(--color-brand-teal); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+@media (max-width: 480px) { .features { grid-template-columns: 1fr; } }
 .contact-lines a { color: #FFFFFF; font-weight: 600; }
 .head{text-align:center;margin-bottom:48px}.head .section-subtitle{margin:0 auto}
 .check input{width:20px;height:20px;accent-color:#01B3C4;flex:none}
@@ -655,7 +647,7 @@ footer p:last-child { margin-top: 12px; }
 .stairs{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:end}
 .stairs li{background:var(--surface-raised);border:1px solid var(--border-default);border-top:4px solid #01B3C4;border-radius:12px;padding:28px 24px}
 .stairs li:nth-child(1){min-height:240px}.stairs li:nth-child(2){min-height:290px}.stairs li:nth-child(3){min-height:340px}.stairs li:nth-child(4){min-height:390px}
-.stairs p{margin-top:10px;font-size:15px;line-height:23px;color:var(--text-secondary)}.stairs a,.sec-faq__cta a{text-decoration:underline}
+.stairs p{margin-top:10px;font-size:15px;line-height:23px;color:var(--text-secondary)}.stairs a{text-decoration:underline}
 @media(max-width:1024px){.stairs{grid-template-columns:1fr}.stairs li:nth-child(n){min-height:0}}
 .emergency{background:var(--color-brand-wordmark);color:#C9D2E3}.emergency h2{color:#fff}
 .emergency__grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.emergency__grid>div>p:not(.eyebrow){margin-bottom:24px;font-size:17px}
@@ -712,7 +704,7 @@ footer p:last-child { margin-top: 12px; }
         <p class="eyebrow">sib.secure · IT-Sicherheit</p>
         <h1>Alles sicher?<br> <span style="white-space:nowrap">IT-Sicherheit</span>, die zu Ihrem Unternehmen passt.</h1>
         <p class="subtitle">Wir finden die Lücken, bevor es andere tun. Umfassende Sicherheitskonzepte zum Schutz Ihrer Daten und Systeme vor aktuellen Bedrohungen – Schritt für Schritt und so weit, wie es für Sie sinnvoll ist.</p>
-        <ul class="chips" aria-label="Schwerpunkte">
+        <ul class="features" aria-label="Schwerpunkte">
           <li>IT-Schwachstellen-Scan</li>
           <li>Backup &amp; Recovery</li>
           <li>Netzwerk &amp; Firewall</li>
@@ -787,10 +779,9 @@ footer p:last-child { margin-top: 12px; }
     </div>
   </section>
 
-  <section id="faq" style="padding-top:0">
-    <div class="container"><div class="sec-faq__inner">
-      <div class="sec-faq__intro"><p class="eyebrow">FAQ</p><h2 style="font-size:30px;line-height:38px">Häufige Fragen zu sib.secure</h2>
-      <p class="sec-faq__cta">Weitere Antworten in unseren <a href="/faq/">häufig gestellten Fragen</a>.</p></div>
+  <section id="faq">
+    <div class="container">
+      <h2 class="eyebrow">FAQ</h2>
       <div>
         <details class="sec-faq__item" open>
           <summary><h3 class="sec-faq__q">Was kostet der Einstieg?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
@@ -813,8 +804,16 @@ footer p:last-child { margin-top: 12px; }
           <div class="sec-faq__a"><p>Wo wir personenbezogene Daten in Ihrem Auftrag verarbeiten, schließen wir einen Auftragsverarbeitungsvertrag nach DSGVO, auf Wunsch auch eine gesonderte Vertraulichkeitsvereinbarung (NDA). Wir nutzen nur die Zugänge, die für die Aufgabe wirklich nötig sind.</p></div>
         </details>
       </div>
-    </div></div>
+    </div>
   </section>
+
+<section class="sec-contact" id="kontakt"><div class="container"><div class="sec-contact__text">
+  <p class="eyebrow eyebrow--inverse">Gerne melden!</p><h2>Wo steht Ihre IT heute?</h2>
+  <p>Im kostenlosen und unverbindlichen Erstgespräch klären wir, welche Stufe für Sie der richtige Einstieg ist.</p>
+  <p class="contact-lines">E-Mail: <a href="mailto:hallo@sib.io">hallo@sib.io</a><br>Telefon: <a href="tel:+49731141121130">+49 (0)731 14 112 113-0</a></p>
+  <div class="sec-hero__actions"><a class="cta-btn on-navy" href="mailto:hallo@sib.io?subject=Anfrage%20IT-Sicherheits-Check">IT-Sicherheits-Check anfragen</a>
+  <a class="cta-btn ghost-navy" href="tel:+49731141121130">Anrufen</a></div>
+</div></div></section>
 
   <section class="sec-note related">
     <div class="container"><h2>Passt gut dazu</h2>
@@ -825,13 +824,6 @@ footer p:last-child { margin-top: 12px; }
     </div></div>
   </section>
 </main>
-<section class="sec-contact" id="kontakt"><div class="container"><div class="sec-contact__text">
-  <p class="eyebrow eyebrow--inverse">Gerne melden!</p><h2>Wo steht Ihre IT heute?</h2>
-  <p>Im kostenlosen und unverbindlichen Erstgespräch klären wir, welche Stufe für Sie der richtige Einstieg ist.</p>
-  <p class="contact-lines">E-Mail: <a href="mailto:hallo@sib.io">hallo@sib.io</a><br>Telefon: <a href="tel:+49731141121130">+49 (0)731 14 112 113-0</a></p>
-  <div class="sec-hero__actions"><a class="cta-btn on-navy" href="mailto:hallo@sib.io?subject=Anfrage%20IT-Sicherheits-Check">IT-Sicherheits-Check anfragen</a>
-  <a class="cta-btn ghost-navy" href="tel:+49731141121130">Anrufen</a></div>
-</div></div></section>
 <script>
 const b=[...document.querySelectorAll('.check input')],r=document.getElementById('result');
 b.forEach(x=>x.addEventListener('change',()=>{const n=b.filter(i=>i.checked).length;
