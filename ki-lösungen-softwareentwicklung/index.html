@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KI-Lösungen &amp; Softwareentwicklung | sib.automate | sib.io Ulm</title>
+<meta name="description" content="KI-Assistenten, Agenten, RAG und lokale KI, dazu Individualsoftware, Schnittstellen und Automatisierung: maßgeschneiderte Entwicklung für den Mittelstand aus Ulm.">
+<meta name="theme-color" content="#17253F">
+<link rel="canonical" href="https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/">
+<meta property="og:site_name" content="sib.io">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="KI und Software, die sich Ihrem Unternehmen anpassen | sib.automate">
+<meta property="og:description" content="KI-Assistenten, Agenten, RAG und lokale KI, dazu Individualsoftware, Schnittstellen und Automatisierung: maßgeschneiderte Entwicklung für den Mittelstand aus Ulm.">
+<meta property="og:image" content="https://sib.io/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="sib.io — IT-Consulting aus Ulm">
+
+<link rel="icon" type="image/svg+xml" href="/assets/logos/sib_square-image-logo.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sib.io/#organization",
+      "name": "sib.io",
+      "alternateName": [
+        "sib.io IT-Consulting",
+        "Harald Öhl IT-Consulting"
+      ],
+      "description": "IT-Beratung und Softwareentwicklung aus Ulm für den Mittelstand: individuelle Software, KI-Lösungen, IT-Infrastruktur, IT-Sicherheit und Schulungen.",
+      "slogan": "simple is better, small is beautiful",
+      "url": "https://sib.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://sib.io/#logo",
+        "url": "https://sib.io/assets/sib-logo.png",
+        "contentUrl": "https://sib.io/assets/sib-logo.png",
+        "width": 440,
+        "height": 134,
+        "caption": "sib.io"
+      },
+      "image": "https://sib.io/og-card.png",
+      "email": "hallo@sib.io",
+      "telephone": "+49-731-14112113-0",
+      "vatID": "DE253147210",
+      "foundingDate": "2006",
+      "founder": {
+        "@type": "Person",
+        "@id": "https://sib.io/#harald-oehl",
+        "name": "Harald Öhl"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Auf der Insel 2",
+        "postalCode": "89073",
+        "addressLocality": "Ulm",
+        "addressRegion": "Baden-Württemberg",
+        "addressCountry": "DE"
+      },
+      "location": {
+        "@id": "https://sib.io/#localbusiness"
+      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+49-731-14112113-0",
+          "email": "hallo@sib.io",
+          "availableLanguage": [
+            "de"
+          ],
+          "areaServed": "DE"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "Mobil",
+          "telephone": "+49-170-8322979",
+          "availableLanguage": [
+            "de"
+          ]
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ulm"
+        },
+        {
+          "@type": "City",
+          "name": "Neu-Ulm"
+        },
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        },
+        "International (remote)"
+      ],
+      "knowsAbout": [
+        "IT-Beratung",
+        "Individuelle Softwareentwicklung",
+        "Webentwicklung",
+        "KI-Integration",
+        "Retrieval-Augmented Generation (RAG)",
+        "KI-Modell-Fine-Tuning",
+        "IT-Sicherheit",
+        "Cloud-Migration",
+        "Microsoft 365",
+        "Google Workspace",
+        "Backup und Recovery",
+        "Netzwerk und Firewall",
+        "Schnittstellen und APIs",
+        "Automatisierung",
+        "IT-Schulungen",
+        "Informationssicherheits-Managementsystem (ISMS)",
+        "ISO/IEC 27001"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "@id": "https://sib.io/#leistungen",
+        "name": "Leistungsmodule von sib.io",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-operate",
+              "name": "sib.operate – Infrastruktur & Cloud",
+              "description": "Hardware, Software und Netzwerke: moderne IT-Infrastrukturen, die Arbeitsprozesse erleichtern und Wachstum ermöglichen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/it-sicherheit-cyber-security/#service",
+              "name": "sib.secure – IT-Sicherheit & Cyber-Security",
+              "description": "Umfassende Sicherheitskonzepte zum Schutz von Daten und Systemen vor aktuellen Bedrohungen.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              },
+              "url": "https://sib.io/it-sicherheit-cyber-security/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-consult",
+              "name": "sib.consult – IT-Beratung",
+              "description": "Bedarfsanalyse und digitale Transformation: von der Analyse des Ist-Zustands über Beratung zu IT-Trendthemen bis zur Begleitung neuer Systeme bis zum Go-live.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#service",
+              "name": "sib.automate – Web-, Software- & KI-Entwicklung",
+              "description": "Maßgeschneiderte Software- und Weblösungen sowie KI-Lösungen: Use-Case-Identifikation, Datenvorbereitung, Entwicklung und Systemintegration bis zur unternehmensweiten KI-Strategie.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              },
+              "url": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/#sib-amplify",
+              "name": "sib.amplify – Digitale Außenwirkung",
+              "description": "Strategie und Umsetzung der digitalen Präsenz für Kundengewinnung und nachhaltiges Wachstum.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://sib.io/schulungen/#service",
+              "name": "sib.school – Schulungen",
+              "description": "Praxisnahe Schulungen zu IT-Sicherheit & Awareness, Microsoft 365, Datenschutz, IT-Grundlagen und KI-Anwendung – vor Ort, online oder inhouse in Ulm.",
+              "provider": {
+                "@id": "https://sib.io/#organization"
+              },
+              "url": "https://sib.io/schulungen/"
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/sib-io/",
+        "https://share.google/rxdjIinaKrVUH0BBe"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sib.io/#website",
+      "url": "https://sib.io/",
+      "name": "sib.io",
+      "inLanguage": "de-DE",
+      "publisher": {
+        "@id": "https://sib.io/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#service",
+      "name": "sib.automate",
+      "serviceType": "KI-Lösungen und Softwareentwicklung",
+      "url": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/",
+      "description": "KI-Assistenten, Agenten, RAG und lokale KI, dazu Individualsoftware, Schnittstellen und Automatisierung: maßgeschneiderte Entwicklung für den Mittelstand aus Ulm.",
+      "provider": {
+        "@id": "https://sib.io/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Ulm"
+        },
+        {
+          "@type": "City",
+          "name": "Neu-Ulm"
+        },
+        {
+          "@type": "Country",
+          "name": "Deutschland"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Kleine und mittelständische Unternehmen"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Leistungen von sib.automate",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "KI-Assistenten und Agenten",
+              "description": "Individuelle Assistenten und Agenten auf Basis von Claude, Gemini, Copilot, ChatGPT oder lokalen Modellen."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "RAG-Projekte",
+              "description": "Antworten auf Basis eigener Unternehmensdaten, mit Quellenangabe."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Model-Fine-Tuning",
+              "description": "Anpassung von KI-Modellen an spezifische Anwendungsfälle."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Individualsoftware",
+              "description": "Maßgeschneiderte Web- und Softwarelösungen."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Schnittstellen und APIs",
+              "description": "Verbindung bestehender Systeme."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automatisierung",
+              "description": "Automatisierung wiederkehrender Abläufe."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "sib.io",
+          "item": "https://sib.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "KI-Lösungen & Softwareentwicklung",
+          "item": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#webpage",
+      "url": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/",
+      "name": "KI-Lösungen & Softwareentwicklung | sib.automate | sib.io Ulm",
+      "description": "KI-Assistenten, Agenten, RAG und lokale KI, dazu Individualsoftware, Schnittstellen und Automatisierung: maßgeschneiderte Entwicklung für den Mittelstand aus Ulm.",
+      "inLanguage": "de-DE",
+      "isPartOf": {
+        "@id": "https://sib.io/#website"
+      },
+      "about": {
+        "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#service"
+      },
+      "breadcrumb": {
+        "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#faq"
+      },
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#faq",
+      "url": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/",
+      "inLanguage": "de-DE",
+      "about": {
+        "@id": "https://sib.io/ki-l%C3%B6sungen-softwareentwicklung/#service"
+      },
+      "publisher": {
+        "@id": "https://sib.io/#organization"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Was kostet eine individuelle Lösung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Das hängt von Ihrem Vorhaben ab. Pauschalpreise ohne Kenntnis Ihrer Situation wären unseriös. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ist unser Vorhaben zu klein?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Nein. Ein Mindestauftragsvolumen gibt es bei uns nicht. Ob Automatisierungsskript, einzelne Schnittstelle oder umfangreiche Individualsoftware: Jedes Vorhaben ist willkommen.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Brauchen wir ein eigenes RAG-System?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Nicht immer. Für viele Anwendungsfälle reichen bereits die Wissensfunktionen der Business-Varianten von Claude, ChatGPT, Gemini oder Copilot. Wir sagen Ihnen ehrlich, wann sich ein eigenes System lohnt.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Können wir KI nutzen, ohne Daten in die Cloud zu geben?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Ja. Lokale KI-Modelle laufen auf eigener Hardware, und Ihre Daten verlassen das Haus nicht. Wir planen und bauen solche Systeme mit Ihnen und passen Modelle bei Bedarf per Fine-Tuning an.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Machen wir uns von sib.io abhängig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Nein. Wir dokumentieren nachvollziehbar und setzen wo möglich auf offene Standards und verbreitete Technologien. Zugangsdaten und Administrationsrechte bleiben bei Ihnen. Nutzungsrechte und den Zugang zum Quellcode regeln wir transparent im Vertrag.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Arbeiten Sie mit unserer IT-Abteilung zusammen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Ja. Wir arbeiten gern ergänzend zu Ihrer internen IT oder Ihrem bestehenden Dienstleister, als Partner und nicht als Konkurrenz.</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+/* ============================================================
+   sib.io — Self-hosted Manrope (DSGVO-konform, keine CDN-Requests)
+   ============================================================ */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/manrope-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/manrope-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/manrope-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/manrope-latin-700-normal.woff2') format('woff2');
+}
+
+.icon { width: 20px; height: 20px; stroke-width: 1.6; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+:root {
+  --color-brand-wordmark: #17253F;
+  --color-brand-yellow:   #FFD732;
+  --color-brand-pink:     #E8397F;
+  --color-brand-teal:     #01B3C4;
+  --color-brand-blue:     #3B4496;
+
+  --surface-page:      #FFFFFF;
+  --surface-raised:    #FAFAFA;
+  --surface-sunken:    #F2F2F2;
+  --surface-info-soft: #EEF0FA;
+
+  --text-primary:   #17253F;
+  --text-secondary: #374151;
+  --text-muted:     #6B7280;
+  --text-inverse:   #FFFFFF;
+
+  --border-default: #E5E5E5;
+
+  --accent-primary:   var(--color-brand-wordmark);
+  --accent-secondary: var(--color-brand-blue);
+
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  --shadow-md: 0 4px 12px -2px rgb(23 37 63 / 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-page:      #0E1622;
+    --surface-raised:    #1F2A3A;
+    --surface-sunken:    #0A1019;
+    --surface-info-soft: #1A1F35;
+    --text-primary:   #FFFFFF;
+    --text-secondary: #E5E5E5;
+    --text-muted:     #9CA3AF;
+    --text-inverse:   #17253F;
+    --border-default: #374151;
+    --accent-primary:   #6C72B0;
+    --accent-secondary: var(--color-brand-blue);
+    --shadow-md: 0 4px 12px -2px rgb(0 0 0 / 0.5);
+  }
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+  font-family: 'Manrope', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background-color: var(--surface-page); color: var(--text-primary); line-height: 1.6; font-weight: 400; transition: background-color 200ms ease, color 200ms ease; }
+img { max-width: 100%; display: block; }
+a { color: var(--accent-secondary); text-decoration: none; transition: opacity 150ms ease; }
+a:hover { opacity: 0.85; }
+:focus-visible { outline: 2px solid var(--accent-secondary); outline-offset: 3px; border-radius: 4px; }
+
+.container { width: 100%; max-width: 1248px; margin-inline: auto; padding-inline: 24px; }
+@media (min-width: 768px) { .container { padding-inline: 32px; } }
+
+section { padding-block: 96px; }
+@media (max-width: 640px) { section { padding-block: 64px; } }
+
+.eyebrow { font-weight: 600; font-size: 12px; line-height: 16px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent-secondary); margin-bottom: 8px; }
+.eyebrow--inverse { color: var(--color-brand-yellow); }
+h1 { font-weight: 700; font-size: 48px; line-height: 56px; letter-spacing: -0.8px; color: var(--text-primary); margin-bottom: 16px; }
+h2 { font-weight: 700; font-size: 36px; line-height: 44px; letter-spacing: -0.6px; color: var(--text-primary); margin-bottom: 16px; }
+h3 { font-weight: 600; font-size: 21px; line-height: 29px; letter-spacing: -0.2px; color: var(--text-primary); }
+@media (max-width: 640px) {
+  h1 { font-size: 32px; line-height: 40px; letter-spacing: -0.5px; }
+  h2 { font-size: 27px; line-height: 35px; letter-spacing: -0.4px; }
+}
+.subtitle { font-size: 18px; line-height: 27px; font-weight: 400; color: var(--text-secondary); max-width: 620px; margin-bottom: 32px; }
+.section-subtitle { font-size: 17px; line-height: 26px; color: var(--text-muted); max-width: 640px; margin-bottom: 48px; }
+
+.cta-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; border-radius: var(--radius-full); font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 24px; border: 1.5px solid transparent; cursor: pointer; transition: opacity 150ms ease, background-color 150ms ease, color 150ms ease, border-color 150ms ease; white-space: nowrap; text-decoration: none; }
+.cta-btn:hover { opacity: 0.9; }
+.cta-btn { background-color: var(--accent-primary); color: var(--text-inverse); }
+.cta-btn.secondary { background-color: transparent; color: var(--accent-primary); border-color: var(--accent-primary); }
+.cta-btn.on-navy { background-color: var(--color-brand-yellow); color: var(--color-brand-wordmark); }
+.cta-btn.ghost-navy { background-color: transparent; color: #EFEFEF; border-color: rgba(255,255,255,0.4); }
+
+/* Mini-Header (dunkel, wie in der Vorlage) */
+.aut-topbar { padding-block: 20px; background-color: var(--color-brand-wordmark); }
+@media (prefers-color-scheme: dark) { .aut-topbar { background-color: #0A1019; } }
+.aut-topbar__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.aut-topbar__logo { display: block; width: 140px; flex: 0 0 auto; }
+.aut-topbar__logo svg { display: block; width: 100%; height: auto; }
+.aut-topbar__logo .wordmark-fill { fill: #FFFFFF; }
+.aut-topbar__nav { display: flex; align-items: center; gap: 28px; }
+.aut-topbar__back { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 500; color: #C9D2E3; }
+.aut-topbar__back:hover { opacity: 1; color: #FFFFFF; }
+.aut-topbar .cta-btn { background-color: var(--color-brand-teal); color: var(--color-brand-wordmark); }
+/* Mobil: nur das Logo im Header, Zurück-Link und Button ausblenden */
+@media (max-width: 640px) { .aut-topbar__nav { display: none; } }
+
+/* Verlaufslinie in den CI-Farben, Trenner zwischen Header und Hero */
+.ci-strip { height: 4px; background: linear-gradient(90deg, #3B4496 0%, #0C90BB 25%, #01B3C4 45%, #E8397F 70%, #F9B564 88%, #FFD732 100%); }
+
+/* HERO */
+.aut-hero { padding-block: 120px 152px; background-color: var(--color-brand-wordmark); }
+@media (max-width: 640px) { .aut-hero { padding-block: 72px 96px; } }
+@media (prefers-color-scheme: dark) { .aut-hero { background-color: #0A1019; } }
+.aut-hero .eyebrow { color: var(--color-brand-yellow); }
+.aut-hero h1 { color: #FFFFFF; }
+.aut-hero .subtitle { color: #C9D2E3; }
+.aut-hero__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: start; }
+.aut-hero__actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 8px; }
+.aut-hero__aside { display: flex; flex-direction: column; gap: 20px; }
+.panel { background-color: var(--surface-raised); border: 1px solid var(--border-default); border-radius: var(--radius-xl); padding: 28px; }
+.panel__label { font-size: 12px; font-weight: 600; letter-spacing: 1.6px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px; }
+.panel ul { list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: var(--text-primary); }
+.panel li { display: flex; align-items: center; gap: 12px; }
+.panel .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--color-brand-teal); }
+.panel--stat { display: flex; align-items: baseline; gap: 16px; }
+.panel--stat strong { font-family: 'Manrope', sans-serif; font-size: 44px; font-weight: 800; color: var(--text-primary); line-height: 1; }
+.panel--stat span { font-size: 14px; line-height: 1.4; color: var(--text-muted); }
+
+/* Panels auf dunklem Hero-Hintergrund: Glass-Card-Stil wie .format-card */
+.aut-hero .panel { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); }
+.aut-hero .panel__label { color: #93A1BC; }
+.aut-hero .panel ul, .aut-hero .panel--stat strong { color: #FFFFFF; }
+.aut-hero .panel--stat span { color: #C9D2E3; }
+
+@media (max-width: 1024px) {
+  .aut-hero__grid { grid-template-columns: 1fr; }
+  .aut-hero__aside { flex-direction: row; flex-wrap: wrap; }
+  .aut-hero__aside .panel { flex: 1 1 260px; }
+}
+
+/* THEMEN */
+.topic-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
+.topic-card { display: flex; flex-direction: column; gap: 14px; padding: 32px; background-color: var(--surface-page); border: 1px solid var(--border-default); border-radius: var(--radius-lg); transition: box-shadow 200ms ease, transform 200ms ease; }
+.topic-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.topic-card .icon-chip { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-md); background-color: var(--surface-info-soft); }
+.topic-card p { font-size: 15px; line-height: 23px; color: var(--text-secondary); }
+
+.topic-card--ki { grid-column: span 2; background-color: var(--color-brand-wordmark); color: #EFEFEF; display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; align-items: center; }
+.topic-card--ki h3 { color: #FFFFFF; }
+.topic-card--ki p { color: #C9D2E3; }
+.topic-card--ki .icon-chip { background-color: rgba(255,255,255,0.1); }
+.topic-card--ki ul { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #EFEFEF; }
+.topic-card--ki li { display: flex; align-items: center; gap: 10px; }
+.topic-card--ki .dot { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+
+@media (max-width: 1024px) { .topic-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 640px) {
+  .topic-grid { grid-template-columns: 1fr; }
+  .topic-card--ki { grid-column: auto; grid-template-columns: 1fr; }
+}
+
+/* HINWEIS */
+.aut-note { background-color: var(--surface-raised); }
+.note__box { padding: clamp(28px, 5vw, 48px); display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px; align-items: center; }
+.note__box strong { display: block; font-family: 'Manrope', sans-serif; font-size: 28px; line-height: 1.2; font-weight: 800; color: var(--text-primary); margin-top: 6px; }
+.note__box p { font-size: 17px; line-height: 26px; color: var(--text-secondary); }
+.note__box small { display: block; margin-top: 10px; font-size: 13px; color: var(--text-muted); }
+@media (max-width: 1024px) { .note__box { grid-template-columns: 1fr; } }
+
+/* FAQ (zweispaltig, wie /faq/) */
+.aut-faq__inner { display: grid; grid-template-columns: 260px 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.aut-faq__intro { position: sticky; top: 2rem; }
+.aut-faq__intro .eyebrow { margin-bottom: 12px; }
+.aut-faq__intro p.lead-text { font-size: 15px; line-height: 23px; color: var(--text-muted); margin: 12px 0 0; }
+.aut-faq__intro .aut-faq__cta { margin-top: 24px; font-size: 14px; color: var(--text-muted); line-height: 1.5; }
+.aut-faq__intro .aut-faq__cta a { color: var(--text-primary); font-weight: 600; }
+.aut-faq__item { border-bottom: 1px solid var(--border-default); }
+.aut-faq__item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; }
+.aut-faq__item summary::-webkit-details-marker { display: none; }
+.aut-faq__item summary:focus-visible { outline: 2px solid var(--accent-secondary); outline-offset: 4px; border-radius: 2px; }
+.aut-faq__q { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 600; color: var(--text-primary); }
+.aut-faq__icon { flex: 0 0 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--surface-info-soft); position: relative; transition: background 0.2s; }
+.aut-faq__icon::before, .aut-faq__icon::after { content: ""; position: absolute; left: 50%; top: 50%; width: 0.65rem; height: 2px; background: var(--text-primary); transform: translate(-50%,-50%); transition: transform 0.25s ease; }
+.aut-faq__icon::after { transform: translate(-50%,-50%) rotate(90deg); }
+.aut-faq__item[open] .aut-faq__icon { background: var(--accent-primary); }
+.aut-faq__item[open] .aut-faq__icon::before, .aut-faq__item[open] .aut-faq__icon::after { background: var(--text-inverse); transform: translate(-50%,-50%) rotate(180deg); }
+.aut-faq__a { padding: 0 2.5rem 24px 0; }
+.aut-faq__a p { margin: 0; font-size: 16px; line-height: 25px; color: var(--text-secondary); max-width: 68ch; }
+@media (max-width: 1024px) {
+  .aut-faq__inner { grid-template-columns: 1fr; }
+  .aut-faq__intro { position: static; margin-bottom: 8px; }
+}
+@media (max-width: 640px) { .aut-faq__a { padding-right: 0; } }
+
+/* KONTAKT (dunkle Box, wie .contact auf der Startseite) */
+.aut-contact { background-color: var(--color-brand-wordmark); padding-block: 120px; }
+@media (prefers-color-scheme: dark) { .aut-contact { background-color: #0A1019; } }
+@media (max-width: 640px) { .aut-contact { padding-block: 72px; } }
+@media (min-width: 1200px) {
+  .aut-contact {
+    background-image: url('/assets/logos/sib_signet.svg');
+    background-repeat: no-repeat;
+    background-position: right -80px bottom -110px;
+    background-size: 480px auto;
+  }
+}
+.aut-contact__text h2 { color: #FFFFFF; }
+.aut-contact__text p { font-size: 18px; line-height: 27px; color: #C9D2E3; max-width: 520px; margin-bottom: 24px; }
+.aut-contact__text .eyebrow { font-size: 12px; line-height: 16px; color: var(--color-brand-yellow); max-width: none; margin-bottom: 8px; }
+
+/* Footer (wie auf der Startseite) */
+footer {
+  background-color: var(--surface-sunken);
+  padding: 48px 0 32px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+.footer-links a { color: var(--text-secondary); text-decoration: none; }
+.footer-links a:hover { color: var(--accent-secondary); }
+footer p { margin-bottom: 8px; }
+footer p:last-child { margin-top: 12px; }
+
+/* sib.automate */
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px; }
+.chips li { border: 1.5px solid var(--color-brand-teal); border-radius: var(--radius-full); padding: 6px 16px; font-size: 15px; font-weight: 500; color: #FFFFFF; }
+.contact-lines a { color: #FFFFFF; font-weight: 600; }
+.head{text-align:center;margin-bottom:48px}.head .section-subtitle{margin:0 auto}
+.person{display:flex;gap:48px;align-items:center;max-width:960px}.person img{border-radius:50%;width:160px;height:160px;object-fit:cover;flex:none}.person p:last-child{color:var(--text-secondary);font-size:17px}
+@media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
+.related h2{margin-bottom:32px}.related .topic-card span{font-size:14px;font-weight:700;color:var(--text-primary);display:flex;align-items:center;gap:8px}.related .topic-card span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.related .topic-card:hover{opacity:1}
+/* Helleres Blau im Dark Mode, damit Eyebrows und Links lesbar bleiben */
+@media (prefers-color-scheme: dark) { :root { --color-brand-blue: #9BA3E8; } .person p:last-child { color: var(--text-secondary); } }
+.chips li { border-color: var(--color-brand-pink); }
+.finder { border: 0; display: grid; gap: 14px; }
+.finder legend { margin-bottom: 16px; }
+.finder label { display: flex; gap: 12px; align-items: center; cursor: pointer; line-height: 1.4; color: #FFFFFF; }
+.finder input { width: 20px; height: 20px; flex: none; accent-color: #E8397F; }
+.finder__result { margin-top: 24px; padding: 20px; border-radius: var(--radius-lg); background: #FFFFFF; min-height: 134px; }
+.finder__result strong { font-size: 18px; color: #17253F; }
+.finder__result p { margin-top: 4px; font-size: 15px; line-height: 23px; color: #374151; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.duo article { background: var(--surface-raised); border: 1px solid var(--border-default); border-top: 4px solid var(--color-brand-pink); border-radius: var(--radius-lg); padding: clamp(24px, 4vw, 40px); scroll-margin-top: 24px; }
+.duo h3 { font-size: 26px; line-height: 34px; }
+.duo article > p { margin: 8px 0 24px; color: var(--text-secondary); }
+.duo dl > div { padding: 16px 0; border-top: 1px solid var(--border-default); }
+.duo dt { font-weight: 600; }
+.duo dd { font-size: 15px; line-height: 23px; color: var(--text-secondary); }
+.levels { background: var(--color-brand-wordmark); }
+.levels h2, .levels h3 { color: #FFFFFF; }
+.levels .section-subtitle, .levels__note { color: #C9D2E3; }
+.levels__grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius-lg); overflow: hidden; }
+.levels article { padding: 32px; }
+.levels article:nth-child(1) { background: rgba(255,255,255,.04); }
+.levels article:nth-child(2) { background: rgba(255,255,255,.09); }
+.levels article:nth-child(3) { background: rgba(255,255,255,.15); }
+.levels__verb { font-size: 15px; font-weight: 700; color: #FF8DB9; }
+.levels article p:last-child { margin-top: 8px; font-size: 15px; line-height: 23px; color: #DCE2EE; }
+.levels__note { margin: 28px auto 0; max-width: 640px; text-align: center; font-size: 15px; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 20px 24px 20px 0; vertical-align: top; border-bottom: 1px solid var(--border-default); font-size: 16px; line-height: 24px; }
+thead th { font-size: 18px; border-bottom: 2px solid var(--color-brand-pink); }
+thead td { border-bottom: 2px solid var(--color-brand-pink); }
+tbody th { width: 220px; font-size: 18px; font-weight: 600; }
+tbody td { width: 27%; color: var(--text-secondary); }
+.flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 40px; counter-reset: s; list-style: none; }
+.flow li { counter-increment: s; }
+.flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #C72A68; color: #FFFFFF; font-weight: 700; }
+.flow p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
+.flow a { text-decoration: underline; }
+@media (max-width: 760px) {
+  .options thead { display: none; }
+  .options, .options tbody, .options tr, .options th, .options td { display: block; width: auto; }
+  .options tr { padding: 20px 0; border-top: 2px solid var(--color-brand-pink); }
+  .options th, .options td { padding: 0 0 12px; border: 0; }
+  .options td::before { content: attr(data-label); display: block; font-size: 14px; font-weight: 600; color: var(--text-primary); }
+}
+@media (max-width: 1024px) { .duo, .levels__grid, .flow { grid-template-columns: 1fr; } }
+.aut-faq__cta a { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<header class="aut-topbar">
+  <div class="container aut-topbar__inner">
+    <a href="/" class="aut-topbar__logo" aria-label="Zur Startseite von sib.io">
+      <svg viewBox="58.9 58.9 482.2 146.3" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sib.io">
+        <path class="wordmark-fill" d="M92.148 142.673C111.726 147.566 120.989 156.306 120.989 168.715C120.989 182 109.802 194.06 90.0502 194.06C70.3008 194.06 58.9379 183.572 58.9379 183.572L62.7845 178.153C62.7845 178.153 73.9704 187.593 90.4017 187.593C105.607 187.593 113.998 179.553 113.998 170.462C113.998 161.724 109.802 154.034 88.6528 148.963C72.573 144.945 62.4357 136.554 62.4357 125.018C62.4357 113.307 72.2215 102.12 91.2732 102.12C108.23 102.12 118.368 110.86 118.368 110.86L114.521 116.453C114.521 116.453 105.958 108.588 91.6247 108.588C76.5915 108.588 69.426 116.453 69.426 123.444C69.426 131.31 74.1449 138.303 92.148 142.673Z"/>
+        <path class="wordmark-fill" d="M153.661 192.311H146.321V103.869H153.661V192.311ZM149.992 71.7073C153.312 71.7073 156.111 74.5048 156.111 77.8262C156.111 81.1469 153.312 83.9424 149.992 83.9424C146.67 83.9424 143.875 81.1469 143.875 77.8262C143.875 74.5048 146.67 71.7073 149.992 71.7073Z"/>
+        <path class="wordmark-fill" d="M231.09 187.593C253.114 187.593 269.893 170.639 269.893 148.089C269.893 125.542 253.114 108.588 231.09 108.588C209.068 108.588 192.114 125.542 192.114 148.089C192.114 170.639 209.068 187.593 231.09 187.593ZM192.986 69.961V124.669C200.677 111.034 215.184 102.12 232.138 102.12C256.958 102.12 276.884 122.046 276.884 147.915C276.884 173.783 256.609 194.06 231.79 194.06C214.835 194.06 200.677 185.495 192.986 172.036L191.763 192.311H185.995V69.961H192.986Z"/>
+        <path class="wordmark-fill" d="M359.288 194.202C352.787 194.202 347.517 188.931 347.517 182.431V120.359C347.517 113.858 352.787 108.588 359.288 108.588C365.79 108.588 371.06 113.858 371.06 120.359V182.431C371.06 188.931 365.79 194.202 359.288 194.202Z"/>
+        <path class="wordmark-fill" d="M312.2 194.202C305.699 194.202 300.429 188.932 300.429 182.431V182.123C300.429 175.621 305.699 170.35 312.2 170.35C318.702 170.35 323.972 175.621 323.972 182.123V182.431C323.972 188.932 318.702 194.202 312.2 194.202Z"/>
+        <path d="M418.718 82.9618C401.663 105.241 406.074 129.268 406.534 131.893C409.522 115.208 419.336 99.9455 433.754 90.669C444.003 84.1385 455.83 80.9258 467.961 80.9702C490.219 80.9858 508.233 99.0538 508.132 121.221C508.251 136.491 499.247 150.696 485.642 157.408C473.118 163.465 457.38 163.122 447.188 152.918C435.667 141.383 435.629 122.783 447.098 111.276C451.462 106.987 456.711 104.338 462.151 103.16C455.091 104.192 448.298 107.132 442.604 111.598C433.183 119.252 427.558 130.937 427.526 143.071C427.446 162.899 441.817 179.319 460.657 182.767C475.641 185.437 491.944 180.475 504.027 171.715C515.609 163.501 524.108 151.35 527.826 137.691C528.291 135.795 528.737 133.978 529.028 132.04C529.028 132.04 535.326 158.121 516.959 181.251C531.533 169.836 541.042 152.07 540.967 132.121C541.085 112.135 531.634 94.4089 516.949 83.0194C505.643 68.3553 487.89 58.9766 467.85 58.9189C447.791 58.9401 430.037 68.3194 418.718 82.9618Z" fill="url(#paint0_radial_aut)"/>
+        <path d="M433.79 90.6987C419.235 99.9615 409.487 115.192 406.583 131.973C406.006 129.305 401.612 105.216 418.729 83.0346C418.784 82.8421 418.812 82.7458 419.017 82.7004C404.263 93.9907 394.532 111.832 394.534 131.845C394.537 151.859 404.019 169.593 418.588 180.972C430.101 195.643 447.748 204.988 467.875 205.039C487.824 205.04 505.613 195.873 516.928 181.197C535.263 158.115 529.13 132.066 529.13 132.066C528.781 133.947 528.255 135.776 527.907 137.656C524.155 151.379 515.497 163.483 504.098 171.777C492.001 180.495 475.607 185.477 460.663 182.746C441.71 179.279 427.433 162.877 427.552 143.107C427.6 130.925 433.091 119.162 442.536 111.661C448.216 107.248 454.805 104.347 461.809 103.337C463.68 102.833 465.85 102.623 467.938 102.702C484.067 102.646 497.169 115.793 497.309 131.989C497.245 148.231 484.08 161.333 467.952 161.388C467.01 161.326 466.246 161.315 465.51 161.208C472.221 161.886 479.335 160.491 485.597 157.391C499.228 150.677 508.29 136.5 508.254 121.272C508.124 99.033 490.115 80.9326 467.846 80.9949C455.77 80.9639 443.927 84.1269 433.79 90.6987Z" fill="url(#paint1_radial_aut)"/>
+        <defs>
+          <radialGradient id="paint0_radial_aut" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(472.731 60.5347) rotate(103.78) scale(81.3315 178.684)">
+            <stop stop-color="#FFD732"/>
+            <stop offset="0.07" stop-color="#FFD732"/>
+            <stop offset="0.96" stop-color="#E8397F"/>
+            <stop offset="1" stop-color="#E8397F"/>
+          </radialGradient>
+          <radialGradient id="paint1_radial_aut" cx="0" cy="0" r="1" gradientTransform="matrix(27.6706 -96.2797 177.186 50.9233 446.844 182.735)" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#01B3C4"/>
+            <stop offset="0.32" stop-color="#01B3C4"/>
+            <stop offset="1" stop-color="#3B4496"/>
+          </radialGradient>
+        </defs>
+      </svg>
+    </a>
+    <nav class="aut-topbar__nav" aria-label="Hauptnavigation">
+      <a class="aut-topbar__back" href="/"><span aria-hidden="true">&#8592;</span> Zurück zur Startseite</a>
+      <a href="#kontakt" class="cta-btn">Vorhaben besprechen</a>
+    </nav>
+  </div>
+</header>
+<div class="ci-strip" aria-hidden="true"></div>
+
+<main>
+  <section class="aut-hero">
+    <div class="container aut-hero__grid">
+      <div>
+        <p class="eyebrow">sib.automate · KI &amp; Software</p>
+        <h1>KI und Software, die sich Ihrem Unternehmen anpassen.</h1>
+        <p class="subtitle">Maßgeschneiderte KI-Lösungen und Software-Entwicklung für den Mittelstand: vom kleinen Automatisierungsskript bis zur umfangreichen Individualsoftware.</p>
+        <ul class="chips" aria-label="Schwerpunkte">
+          <li>Individualsoftware</li>
+          <li>Schnittstellen &amp; APIs</li>
+          <li>Automatisierung</li>
+          <li>KI-Assistenten &amp; Agenten</li>
+          <li>Lokale KI</li>
+        </ul>
+        <div class="aut-hero__actions">
+          <a class="cta-btn on-navy" href="#kontakt">Vorhaben besprechen</a>
+          <a class="cta-btn ghost-navy" href="#leistungen">Was wir entwickeln</a>
+        </div>
+      </div>
+      <aside class="panel">
+        <fieldset class="finder">
+          <legend class="panel__label">Wo geht bei Ihnen Zeit verloren?</legend>
+          <label><input type="radio" name="zeit" value="0" checked>Wir tippen Daten doppelt ein.</label>
+          <label><input type="radio" name="zeit" value="1">Wir suchen lange in Dokumenten.</label>
+          <label><input type="radio" name="zeit" value="2">Wir schreiben ähnliche Texte immer neu.</label>
+          <label><input type="radio" name="zeit" value="3">Unsere Software passt nicht zum Ablauf.</label>
+        </fieldset>
+        <div class="finder__result" aria-live="polite">
+          <strong id="f-title">Eine Schnittstelle</strong>
+          <p id="f-text">Ihre Systeme tauschen Daten direkt aus. Oft genügt dafür eine einzelne Verbindung.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="leistungen" aria-labelledby="leistungen-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow">Was wir entwickeln</p>
+        <h2 id="leistungen-title">Zwei Wege, ein Ziel: weniger Handarbeit.</h2>
+        <p class="section-subtitle">Manchmal löst klassische Software das Problem, manchmal KI, oft beides zusammen. Wir empfehlen, was zu Ihrer Aufgabe passt.</p>
+      </div>
+      <div class="duo">
+        <article id="ki">
+          <h3>KI-Lösungen</h3>
+          <p>Von der einzelnen KI-Anwendung bis zur KI-Strategie für Ihr Unternehmen.</p>
+          <dl>
+            <div><dt>Assistenten und Agenten</dt><dd>Claude Skills, Gemini Gems, Custom GPTs und eigenständige Agenten für Ihre Geschäftsprozesse.</dd></div>
+            <div><dt>RAG-Projekte</dt><dd>Antworten aus Ihren eigenen Dokumenten, mit Quellenangabe zum Nachprüfen.</dd></div>
+            <div><dt>Model-Fine-Tuning</dt><dd>Kleine, spezialisierte Modelle, angepasst an Ihren Anwendungsfall.</dd></div>
+            <div><dt>Integration</dt><dd>Use-Case-Identifikation, Datenvorbereitung und Anbindung an Ihre bestehenden Systeme.</dd></div>
+          </dl>
+        </article>
+        <article id="software">
+          <h3>Web- &amp; Software-Entwicklung</h3>
+          <p>Lösungen, die genau auf Ihre Anforderungen zugeschnitten sind.</p>
+          <dl>
+            <div><dt>Individualsoftware</dt><dd>Web- und Softwarelösungen, gebaut um Ihre Prozesse herum.</dd></div>
+            <div><dt>Schnittstellen und APIs</dt><dd>Ihre bestehenden Systeme arbeiten zusammen, statt nebeneinander.</dd></div>
+            <div><dt>Automatisierung</dt><dd>Wiederkehrende Abläufe laufen von selbst, auch als kleines Skript.</dd></div>
+            <div><dt>Transparente Übergabe</dt><dd>Nachvollziehbar dokumentiert. Nutzungsrechte und Zugang zum Quellcode regeln wir im Vertrag.</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="levels" aria-labelledby="levels-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow eyebrow--inverse">KI verständlich</p>
+        <h2 id="levels-title">Chatbot, Assistent oder Agent?</h2>
+        <p class="section-subtitle">Wir entwickeln alle drei und empfehlen die einfachste Variante, die Ihre Aufgabe zuverlässig löst.</p>
+      </div>
+      <div class="levels__grid">
+        <article><p class="levels__verb">antwortet</p><h3>KI-Chatbot</h3><p>Beantwortet Fragen im Dialog, zum Beispiel auf Ihrer Website.</p></article>
+        <article><p class="levels__verb">unterstützt</p><h3>KI-Assistent</h3><p>Kennt Ihre Vorgaben und Dokumente und hilft Mitarbeitenden bei einer bestimmten Aufgabe.</p></article>
+        <article><p class="levels__verb">handelt</p><h3>KI-Agent</h3><p>Erledigt ganze Abläufe in mehreren Schritten, etwa Anfragen prüfen, Daten abgleichen und Vorgänge anlegen.</p></article>
+      </div>
+      <p class="levels__note">Je selbstständiger eine KI arbeitet, desto wichtiger werden klare Berechtigungen, Kontrollpunkte und Nachvollziehbarkeit.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="daten-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow">Ihre Daten</p>
+        <h2 id="daten-title">Sie entscheiden, wo Ihre Daten bleiben.</h2>
+        <p class="section-subtitle">Wir arbeiten herstellerunabhängig mit Anthropic Claude, Google Gemini, Microsoft Copilot, OpenAI ChatGPT und lokalen Open-Source-Modellen.</p>
+      </div>
+      <table class="options">
+        <thead><tr><td></td><th scope="col">Passt gut für</th><th scope="col">Ihre Daten</th><th scope="col">Kosten</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Business-Lizenz</th><td data-label="Passt gut für">KI im Arbeitsalltag Ihrer Teams</td><td data-label="Ihre Daten">Beim Anbieter, mit Auftragsverarbeitungsvertrag</td><td data-label="Kosten">Pro Nutzer und Monat</td></tr>
+          <tr><th scope="row">Eigene Anwendung per API</th><td data-label="Passt gut für">Automatisierungen und eigene Anwendungen</td><td data-label="Ihre Daten">Beim Anbieter, soweit für die Anwendung nötig</td><td data-label="Kosten">Nach tatsächlicher Nutzung</td></tr>
+          <tr><th scope="row">Lokales Modell</th><td data-label="Passt gut für">Besonders sensible Daten, etwa aus Gesundheit, Recht oder Finanzen</td><td data-label="Ihre Daten">Bleiben im Haus</td><td data-label="Kosten">Einmalig für Hardware, danach vor allem Strom und Wartung</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="aut-note" aria-labelledby="ablauf-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow">So gehen wir vor</p>
+        <h2 id="ablauf-title">Klein starten, dann ausbauen.</h2>
+        <p class="section-subtitle">So bleibt das Risiko klein, und Sie investieren erst weiter, wenn der Nutzen sichtbar ist.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Potenziale finden</h3><p>Gemeinsam mit Ihren Teams suchen wir die Aufgaben, bei denen KI oder Software spürbar entlastet.</p></li>
+        <li><h3>Pilot umsetzen</h3><p>Ein überschaubares erstes Projekt zeigt schnell, ob der Ansatz im Alltag trägt.</p></li>
+        <li><h3>Ausbauen und verankern</h3><p>Was sich bewährt, übertragen wir auf weitere Bereiche. Über <a href="/schulungen/">sib.school</a> schulen wir Ihr Team.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="container person">
+      <img src="/assets/harald-oehl.jpg" srcset="/assets/harald-oehl.jpg 1x, /assets/harald-oehl-2x.jpg 2x" loading="lazy" alt="Harald Öhl" width="160" height="160">
+      <div><p class="eyebrow">Ihr Ansprechpartner</p>
+      <h2>Harald Öhl</h2>
+      <p>Inhaber und IT-Consultant. sib.io programmiert seit 2006 individuelle Lösungen. Durch langjährige Kundenbeziehungen kennen wir viele Branchen von innen, und diese Erfahrung fließt in Ihre Lösung ein.</p></div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="container"><div class="aut-faq__inner">
+      <div class="aut-faq__intro"><p class="eyebrow">FAQ</p><h2 style="font-size:30px;line-height:38px">Häufige Fragen zu sib.automate</h2>
+      <p class="aut-faq__cta">Weitere Antworten in unseren <a href="/faq/">häufig gestellten Fragen</a>.</p></div>
+      <div>
+        <details class="aut-faq__item" open>
+          <summary><h3 class="aut-faq__q">Was kostet eine individuelle Lösung?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Das hängt von Ihrem Vorhaben ab. Pauschalpreise ohne Kenntnis Ihrer Situation wären unseriös. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p></div>
+        </details>
+        <details class="aut-faq__item">
+          <summary><h3 class="aut-faq__q">Ist unser Vorhaben zu klein?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Nein. Ein Mindestauftragsvolumen gibt es bei uns nicht. Ob Automatisierungsskript, einzelne Schnittstelle oder umfangreiche Individualsoftware: Jedes Vorhaben ist willkommen.</p></div>
+        </details>
+        <details class="aut-faq__item">
+          <summary><h3 class="aut-faq__q">Brauchen wir ein eigenes RAG-System?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Nicht immer. Für viele Anwendungsfälle reichen bereits die Wissensfunktionen der Business-Varianten von Claude, ChatGPT, Gemini oder Copilot. Wir sagen Ihnen ehrlich, wann sich ein eigenes System lohnt.</p></div>
+        </details>
+        <details class="aut-faq__item">
+          <summary><h3 class="aut-faq__q">Können wir KI nutzen, ohne Daten in die Cloud zu geben?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Ja. Lokale KI-Modelle laufen auf eigener Hardware, und Ihre Daten verlassen das Haus nicht. Wir planen und bauen solche Systeme mit Ihnen und passen Modelle bei Bedarf per Fine-Tuning an.</p></div>
+        </details>
+        <details class="aut-faq__item">
+          <summary><h3 class="aut-faq__q">Machen wir uns von sib.io abhängig?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Nein. Wir dokumentieren nachvollziehbar und setzen wo möglich auf offene Standards und verbreitete Technologien. Zugangsdaten und Administrationsrechte bleiben bei Ihnen. Nutzungsrechte und den Zugang zum Quellcode regeln wir transparent im Vertrag.</p></div>
+        </details>
+        <details class="aut-faq__item">
+          <summary><h3 class="aut-faq__q">Arbeiten Sie mit unserer IT-Abteilung zusammen?</h3><span class="aut-faq__icon" aria-hidden="true"></span></summary>
+          <div class="aut-faq__a"><p>Ja. Wir arbeiten gern ergänzend zu Ihrer internen IT oder Ihrem bestehenden Dienstleister, als Partner und nicht als Konkurrenz.</p></div>
+        </details>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="aut-note related">
+    <div class="container"><h2>Passt gut dazu</h2>
+    <div class="topic-grid">
+      <a class="topic-card" style="--c:var(--accent-primary)" href="/schulungen/"><span>sib.school</span><h3>KI-Schulungen</h3><p>Was KI kann, was nicht, und wie Ihr Team sie sicher nutzt.</p></a>
+      <a class="topic-card" style="--c:#01B3C4" href="/it-sicherheit-cyber-security/"><span>sib.secure</span><h3>IT-Sicherheit</h3><p>Schutz für die Systeme, auf denen Ihre Lösungen laufen.</p></a>
+      <a class="topic-card" style="--c:#3B4496" href="/#services"><span>sib.consult</span><h3>IT-Beratung</h3><p>Die richtigen IT-Entscheidungen, bevor Geld fließt.</p></a>
+    </div></div>
+  </section>
+</main>
+<section class="aut-contact" id="kontakt"><div class="container"><div class="aut-contact__text">
+  <p class="eyebrow eyebrow--inverse">Gerne melden!</p><h2>Welche Aufgabe möchten Sie loswerden?</h2>
+  <p>Schildern Sie uns Ihren Ablauf. Im kostenlosen und unverbindlichen Erstgespräch sagen wir Ihnen ehrlich, ob sich eine eigene Lösung lohnt.</p>
+  <p class="contact-lines">E-Mail: <a href="mailto:hallo@sib.io">hallo@sib.io</a><br>Telefon: <a href="tel:+49731141121130">+49 (0)731 14 112 113-0</a></p>
+  <div class="aut-hero__actions"><a class="cta-btn on-navy" href="mailto:hallo@sib.io?subject=Anfrage%20KI%20und%20Software">Vorhaben besprechen</a>
+  <a class="cta-btn ghost-navy" href="tel:+49731141121130">Anrufen</a></div>
+</div></div></section>
+<script>
+const tipps=[
+['Eine Schnittstelle','Ihre Systeme tauschen Daten direkt aus. Oft genügt dafür eine einzelne Verbindung.'],
+['Ein Wissensassistent','Ihr Team fragt in normaler Sprache und erhält Antworten aus Ihren Dokumenten, mit Quellenangabe.'],
+['Ein KI-Assistent','Er kennt Ihre Vorgaben und liefert Entwürfe, die Ihr Team nur noch prüft.'],
+['Individualsoftware','Wir bauen die Lösung um Ihren Ablauf herum. Gern erst als kleiner Pilot.']];
+const zeige=()=>{const t=tipps[document.querySelector('.finder input:checked').value];document.getElementById('f-title').textContent=t[0];document.getElementById('f-text').textContent=t[1]};
+document.querySelectorAll('.finder input').forEach(i=>i.addEventListener('change',zeige));zeige();
+</script>
+
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="/">Startseite</a>
+      <a href="/#services">Leistungen</a>
+      <a href="/it-sicherheit-cyber-security/">IT-Sicherheit</a>
+      <a href="/schulungen/">Schulungen</a>
+      <a href="/faq/">Häufige Fragen (FAQ)</a>
+      <a href="/#impressum">Impressum</a>
+      <a href="/#datenschutz">Datenschutzerklärung</a>
+    </div>
+    <p>© 2026 sib.io. USt.-IdNr.: DE253147210</p>
+    <p style="font-size: 13px;">Warum sib.io? Kurze Domain, lange Erfahrung.<br>Simpel ist besser.<br><a href="https://en.wikipedia.org/wiki/Small_Is_Beautiful">Small Is Beautiful</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
