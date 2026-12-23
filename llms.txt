@@ -6,7 +6,7 @@ sib.io ist ein inhabergeführtes IT-Consulting-Unternehmen mit Sitz in Ulm (Bade
 
 Das Leitmotiv lautet „simple is better, small is beautiful." Betreut werden nationale und internationale Kunden aus Finanzen, Rechtsberatung, Gesundheit, Architektur & Bauwesen, HR, Dienstleistungen, Kunst & Kultur, Design, Automobil, Pharma und Medizintechnik.
 
-Die Hauptseite ist eine einzelne Seite; alle Inhalte sind über Sprungmarken auf https://sib.io/ erreichbar. Ergänzend gibt es eigenständige Landingpages: eine FAQ-Seite unter https://sib.io/faq/ und eine Schulungs-Seite unter https://sib.io/schulungen/.
+Die Hauptseite ist eine einzelne Seite; alle Inhalte sind über Sprungmarken auf https://sib.io/ erreichbar. Ergänzend gibt es eigenständige Landingpages: eine FAQ-Seite unter https://sib.io/faq/, eine Schulungs-Seite unter https://sib.io/schulungen/ und eine Seite zur IT-Sicherheit unter https://sib.io/it-sicherheit/.
 
 ## Leistungen
 
@@ -14,7 +14,7 @@ Wir sind Vor-Ort, sprechen die Sprache von kleinen und mittelständischen Untern
 Somit profitieren alle unsere Kunden von den Anforderungen aller. Unter Leistungen im kurzen Überblick:
 
 - [Infrastruktur & Cloud — sib.operate](https://sib.io/#services): Hardware, Software und Netzwerke. Moderne IT-Infrastrukturen, die Arbeitsprozesse erleichtern und Wachstum ermöglichen.
-- [IT-Sicherheit & Cyber-Security — sib.secure](https://sib.io/#services): Umfassende Sicherheitskonzepte zum Schutz von Daten und Systemen vor aktuellen Bedrohungen.
+- [IT-Sicherheit & Cyber-Security — sib.secure](https://sib.io/it-sicherheit/): Umfassende Sicherheitskonzepte zum Schutz von Daten und Systemen vor aktuellen Bedrohungen. Schwerpunkte: IT-Schwachstellen-Scan, Backup & Recovery, Netzwerk & Firewall, Cloud Security. In vier Stufen: IT-Sicherheits-Check, Grundschutz, Awareness, ISMS nach ISO/IEC 27001. Eigenständige Landingpage mit Selbstcheck und FAQ.
 - [IT-Beratung — sib.consult](https://sib.io/#services): Bedarfsanalyse und digitale Transformation. Von der Analyse des Ist-Zustandes über Beratung zu IT-Trendthemen bis zur Begleitung neuer Systeme bis zum Go-Live.
 - [Web- & Software-Entwicklung — sib.automate](https://sib.io/#services): Maßgeschneiderte Lösungen, zugeschnitten auf die konkreten Anforderungen des Kunden.
 - [KI-Lösungen — sib.automate](https://sib.io/#services): Use-Case-Identifikation, Datenvorbereitung, Entwicklung und Systemintegration. Von der einzelnen KI-Anwendung bis zur unternehmensweiten KI-Strategie.
