@@ -765,15 +765,16 @@ footer p:last-child { margin-top: 12px; }
       </div>
       <aside class="panel">
         <fieldset class="finder">
-          <legend class="panel__label">Wo hakt es bei Ihnen?</legend>
-          <label><input type="radio" name="hakt" value="0" checked>Um die IT kümmert sich niemand richtig.</label>
-          <label><input type="radio" name="hakt" value="1">Dateien liegen überall verteilt.</label>
+          <legend class="panel__label">Wo sehen Sie derzeit den größten Handlungsbedarf?</legend>
+          <label><input type="radio" name="hakt" value="0" checked>Dateien liegen überall verteilt.</label>
+          <label><input type="radio" name="hakt" value="1">Unsere IT verzögert wichtige Prozesse.</label>
           <label><input type="radio" name="hakt" value="2">Neue im Team warten auf ihre Zugänge.</label>
-          <label><input type="radio" name="hakt" value="3">Bei Störungen warten wir zu lange.</label>
+          <label><input type="radio" name="hakt" value="3">Bei einem Offboarding herrscht oftmals Chaos.</label>
+          <label><input type="radio" name="hakt" value="4">Bei Störungen wissen wir nicht so recht, was zu tun ist.</label>
         </fieldset>
         <div class="finder__result" aria-live="polite">
-          <strong id="f-title">Laufende Betreuung</strong>
-          <p id="f-text">Wir übernehmen Updates, Benutzer und Backups. Sie haben einen festen Ansprechpartner.</p>
+          <strong id="f-title">Ein gemeinsamer Ort für Dateien</strong>
+          <p id="f-text">Mit Microsoft 365 oder Google Workspace arbeiten alle am selben Stand, mit klaren Zugriffsrechten.</p>
         </div>
       </aside>
     </div>
@@ -812,7 +813,7 @@ footer p:last-child { margin-top: 12px; }
 
   <section class="ope-note">
     <div class="container"><div class="note__box">
-      <div><p class="eyebrow">Dienstleister wechseln</p><strong>Einfacher, als viele denken.</strong></div>
+      <div><p class="eyebrow">IT-Dienstleister wechseln</p><strong>Einfacher, als viele denken.</strong></div>
       <div><p>Wir übernehmen Ihre bestehende Umgebung strukturiert: Wir verschaffen uns einen Überblick, dokumentieren den Ist-Zustand und sorgen für einen geordneten Übergang, damit Ihr Tagesgeschäft weiterläuft. Zugangsdaten und Administrationsrechte bleiben bei Ihnen.</p></div>
     </div></div>
   </section>
@@ -877,10 +878,11 @@ footer p:last-child { margin-top: 12px; }
 </main>
 <script>
 const tipps=[
-['Laufende Betreuung','Wir übernehmen Updates, Benutzer und Backups. Sie haben einen festen Ansprechpartner.'],
 ['Ein gemeinsamer Ort für Dateien','Mit Microsoft 365 oder Google Workspace arbeiten alle am selben Stand, mit klaren Zugriffsrechten.'],
-['Gepflegte Benutzer und Rechte','Zugänge sind zum ersten Arbeitstag bereit und werden beim Austritt wieder entzogen.'],
-['Vereinbarte Reaktionszeiten','Wir legen im Vertrag fest, wie schnell wir reagieren, und helfen per Fernwartung oder vor Ort.']];
+['Laufende Betreuung','Wir übernehmen Updates, Benutzer und Backups. Sie haben einen festen Ansprechpartner.'],
+['Gepflegte Benutzer und Rechte','Wir richten Konten und Berechtigungen rechtzeitig ein, damit am ersten Arbeitstag alles bereit ist.'],
+['Geordneter Austritt','Zugänge werden beim Austritt zuverlässig entzogen, Daten und Postfächer geordnet übergeben.'],
+['Hilfe bei Störungen','Sie melden sich bei uns, wir kümmern uns per Fernwartung oder vor Ort. Reaktionszeiten legen wir im Vertrag fest.']];
 const zeige=()=>{const t=tipps[document.querySelector('.finder input:checked').value];document.getElementById('f-title').textContent=t[0];document.getElementById('f-text').textContent=t[1]};
 document.querySelectorAll('.finder input').forEach(i=>i.addEventListener('change',zeige));zeige();
 </script>
