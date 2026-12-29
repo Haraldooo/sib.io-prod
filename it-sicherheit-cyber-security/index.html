@@ -328,7 +328,7 @@
         "@id": "https://sib.io/it-sicherheit-cyber-security/#faq"
       },
       "datePublished": "2026-12-23",
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "FAQPage",
@@ -348,6 +348,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "<p>Das hängt von Größe und Ausgangslage Ihres Unternehmens ab. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Wie läuft der IT-Sicherheits-Check ab, und was müssen wir vorbereiten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Zuerst legen wir gemeinsam Ziel, Umfang, Ansprechpartner und Zeitplan fest. Hilfreich sind vorhandene Unterlagen wie Netzplan, Richtlinien, Dienstleisterverträge oder frühere Prüfberichte. Fehlt etwas davon, ist das kein Hindernis. Danach prüfen wir die vereinbarten Bereiche und besprechen die Ergebnisse mit Ihnen.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was bekommen wir am Ende des Checks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Einen Bericht, der die gefundenen Risiken nach Eintrittswahrscheinlichkeit und möglichem Schaden bewertet, mit Maßnahmen für sofort, mittelfristig und langfristig. Wir stellen Ihnen die Ergebnisse vor und legen gemeinsam Verantwortliche und Termine fest.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Stört der Schwachstellen-Scan den laufenden Betrieb?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>In der Regel nicht. Weil ein Scan einzelne Systeme vorübergehend belasten kann, legen wir Zeitpunkt und Umfang vorher mit Ihnen fest. Ohne Ihre schriftliche Freigabe starten wir keine technischen Tests.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was ist der Unterschied zwischen internem und externem Scan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Der externe Scan betrachtet Ihre IT von außen, so wie ein Angreifer sie aus dem Internet sieht. Der interne Scan zeigt, welche Schwachstellen innerhalb Ihres Netzwerks bestehen, etwa wenn ein Gerät bereits befallen ist. Zusammen ergeben beide ein vollständigeres Bild.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Prüfen Sie auch Zugänge von Dienstleistern und externen Nutzern?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Ja, wenn dieser Bereich vereinbart ist. Wir schauen, wer von außen auf Ihre Systeme zugreifen kann, ob die Rechte noch nötig sind und ob die Zugänge ausreichend abgesichert sind.</p>"
           }
         },
         {
@@ -379,7 +419,7 @@
           "name": "Wie vertraulich gehen Sie mit unseren Daten um?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "<p>Wo wir personenbezogene Daten in Ihrem Auftrag verarbeiten, schließen wir einen Auftragsverarbeitungsvertrag nach DSGVO, auf Wunsch auch eine gesonderte Vertraulichkeitsvereinbarung (NDA). Wir nutzen nur die Zugänge, die für die Aufgabe wirklich nötig sind.</p>"
+            "text": "<p>Wo wir personenbezogene Daten in Ihrem Auftrag verarbeiten, schließen wir einen Auftragsverarbeitungsvertrag nach DSGVO, auf Wunsch auch eine gesonderte Vertraulichkeitsvereinbarung (NDA). Wir nutzen nur die Zugänge, die für die Aufgabe wirklich nötig sind. Technische Tests führen wir nur mit Ihrer schriftlichen Freigabe durch.</p>"
           }
         }
       ]
@@ -662,6 +702,22 @@ footer p:last-child { margin-top: 12px; }
 @media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
 .related h2{margin-bottom:32px}.related .topic-card span{font-size:14px;font-weight:700;color:var(--text-primary);display:flex;align-items:center;gap:8px}.related .topic-card span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
 .related .topic-card:hover{opacity:1}
+/* Prüfbereiche und Ablauf */
+.scope{background-color:var(--surface-raised)}
+.scope__grid{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.scope__grid li{background:var(--surface-page);border:1px solid var(--border-default);border-radius:12px;padding:22px 20px}
+.scope__grid h3{font-size:17px;line-height:1.3;hyphens:manual}
+.scope__grid p{margin-top:8px;font-size:15px;line-height:22px;color:var(--text-secondary)}
+.scope__note{margin:24px auto 0;text-align:center;font-size:15px;color:var(--text-secondary);max-width:68ch}
+.flow__title{margin:72px 0 32px;text-align:center;font-size:28px;line-height:1.2}
+.flow{list-style:none;counter-reset:flow;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.flow li{counter-increment:flow;border-top:4px solid #01B3C4;padding-top:20px}
+.flow h4{font-size:20px;line-height:1.3;color:var(--text-primary)}
+.flow h4::before{content:counter(flow) ". "}
+.flow p{margin-top:8px;font-size:16px;line-height:25px;color:var(--text-secondary)}
+@media(max-width:1100px){.scope__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.flow{grid-template-columns:1fr}.flow__title{margin-top:56px}}
+@media(max-width:560px){.scope__grid{grid-template-columns:1fr;gap:12px}.scope__grid li{padding:18px 20px}}
 /* Helleres Blau im Dark Mode, damit Eyebrows und Links lesbar bleiben */
 @media (prefers-color-scheme: dark) { :root { --color-brand-blue: #9BA3E8; } .person p:last-child { color: var(--text-secondary); } }
 </style>
@@ -741,10 +797,37 @@ footer p:last-child { margin-top: 12px; }
       <h2>Vier Stufen. Sie entscheiden, wie weit.</h2>
       <p class="section-subtitle">Die meisten erfolgreichen Angriffe auf den Mittelstand nutzen bekannte Lücken. Jede Stufe bringt für sich schon mehr Sicherheit. Nicht jedes Unternehmen braucht alle vier.</p></div>
       <ol class="stairs">
-        <li><h3>IT-Sicherheits-Check</h3><p>Ein kompakter Blick auf Ihre IT samt IT-Schwachstellen-Scan zeigt, wo die größten Risiken liegen und was sich schnell beheben lässt.</p></li>
+        <li><h3>IT-Sicherheits-Check</h3><p>Ein kompakter Blick auf Ihre IT samt IT-Schwachstellen-Scan zeigt, wo die größten Risiken liegen und was sich schnell beheben lässt. <a href="#pruefbereiche">Was wir prüfen</a></p></li>
         <li><h3>Grundschutz</h3><p>Wir sichern Netzwerk, Firewall, Endgeräte und Cloud-Konten ab, führen Mehr-Faktor-Authentifizierung ein und bauen Ihre Backup- und Recovery-Strategie auf.</p></li>
         <li><h3>Awareness</h3><p>Viele Angriffe beginnen beim Menschen. Über <a href="/schulungen/">sib.school</a> schulen wir Ihre Mitarbeitenden im Alltag.</p></li>
         <li><h3>ISMS nach ISO/IEC 27001</h3><p>Verlangen Kunden, Versicherungen oder Regularien einen Nachweis, begleiten wir Aufbau und Vorbereitung auf die Zertifizierung.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="scope" id="pruefbereiche">
+    <div class="container">
+      <div class="head"><p class="eyebrow">Der IT-Sicherheits-Check</p>
+      <h2>Was wir prüfen.</h2>
+      <p class="section-subtitle">Zehn Bereiche, in denen sich zeigt, wie gut Ihr Unternehmen geschützt ist.</p></div>
+      <ul class="scope__grid">
+        <li><h3>IT-Bestands&shy;aufnahme</h3><p>Geräte, Software und Cloud-Dienste, kritische Daten und Schatten-IT</p></li>
+        <li><h3>IT-Schwachstellen-Scan</h3><p>Intern und extern, auf Wunsch auch Ihre Website</p></li>
+        <li><h3>Zugänge &amp; Berechtigungen</h3><p>Mehr-Faktor-Authentifizierung, Admin-Rechte, verwaiste Konten und externe Nutzer</p></li>
+        <li><h3>Updates &amp; Patch-Stand</h3><p>Betriebssysteme, Anwendungen und Firmware</p></li>
+        <li><h3>Netzwerk &amp; Firewall</h3><p>Netzsegmentierung, WLAN und Fernzugriffe</p></li>
+        <li><h3>Endgeräte &amp; Mobilgeräte</h3><p>Endgeräteschutz und Verschlüsselung</p></li>
+        <li><h3>E-Mail-Sicherheit</h3><p>Phishing-Filter und Schutz vor gefälschten Absendern</p></li>
+        <li><h3>Cloud Security</h3><p>Sichere Konfiguration, zum Beispiel von Microsoft 365</p></li>
+        <li><h3>Backup &amp; Recovery</h3><p>Offline gelagerte Kopie und getestete Wiederherstellung</p></li>
+        <li><h3>Notfallplan &amp; Awareness</h3><p>Meldewege, Zuständigkeiten und Schulung der Mitarbeitenden</p></li>
+      </ul>
+      <p class="scope__note">Welche Bereiche wir in welcher Tiefe prüfen, richtet sich nach Ihrem Bedarf und steht transparent im Angebot.</p>
+      <h3 class="flow__title">So läuft der Check ab</h3>
+      <ol class="flow">
+        <li><h4>Vorbereiten</h4><p>Wir klären Ziel, Umfang und Ansprechpartner, regeln die Vertraulichkeit und holen Ihre schriftliche Freigabe für alle technischen Tests ein.</p></li>
+        <li><h4>Prüfen</h4><p>Wir gehen die vereinbarten Bereiche durch. Wann der Schwachstellen-Scan läuft, stimmen wir vorher mit Ihnen ab.</p></li>
+        <li><h4>Ergebnis besprechen</h4><p>Sie erhalten einen Bericht mit bewerteten Risiken und konkreten Maßnahmen: sofort, mittelfristig und langfristig. Die nächsten Schritte legen wir gemeinsam fest.</p></li>
       </ol>
     </div>
   </section>
@@ -794,6 +877,26 @@ footer p:last-child { margin-top: 12px; }
           <div class="sec-faq__a"><p>Das hängt von Größe und Ausgangslage Ihres Unternehmens ab. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p></div>
         </details>
         <details class="sec-faq__item">
+          <summary><h3 class="sec-faq__q">Wie läuft der IT-Sicherheits-Check ab, und was müssen wir vorbereiten?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
+          <div class="sec-faq__a"><p>Zuerst legen wir gemeinsam Ziel, Umfang, Ansprechpartner und Zeitplan fest. Hilfreich sind vorhandene Unterlagen wie Netzplan, Richtlinien, Dienstleisterverträge oder frühere Prüfberichte. Fehlt etwas davon, ist das kein Hindernis. Danach prüfen wir die vereinbarten Bereiche und besprechen die Ergebnisse mit Ihnen.</p></div>
+        </details>
+        <details class="sec-faq__item">
+          <summary><h3 class="sec-faq__q">Was bekommen wir am Ende des Checks?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
+          <div class="sec-faq__a"><p>Einen Bericht, der die gefundenen Risiken nach Eintrittswahrscheinlichkeit und möglichem Schaden bewertet, mit Maßnahmen für sofort, mittelfristig und langfristig. Wir stellen Ihnen die Ergebnisse vor und legen gemeinsam Verantwortliche und Termine fest.</p></div>
+        </details>
+        <details class="sec-faq__item">
+          <summary><h3 class="sec-faq__q">Stört der Schwachstellen-Scan den laufenden Betrieb?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
+          <div class="sec-faq__a"><p>In der Regel nicht. Weil ein Scan einzelne Systeme vorübergehend belasten kann, legen wir Zeitpunkt und Umfang vorher mit Ihnen fest. Ohne Ihre schriftliche Freigabe starten wir keine technischen Tests.</p></div>
+        </details>
+        <details class="sec-faq__item">
+          <summary><h3 class="sec-faq__q">Was ist der Unterschied zwischen internem und externem Scan?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
+          <div class="sec-faq__a"><p>Der externe Scan betrachtet Ihre IT von außen, so wie ein Angreifer sie aus dem Internet sieht. Der interne Scan zeigt, welche Schwachstellen innerhalb Ihres Netzwerks bestehen, etwa wenn ein Gerät bereits befallen ist. Zusammen ergeben beide ein vollständigeres Bild.</p></div>
+        </details>
+        <details class="sec-faq__item">
+          <summary><h3 class="sec-faq__q">Prüfen Sie auch Zugänge von Dienstleistern und externen Nutzern?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
+          <div class="sec-faq__a"><p>Ja, wenn dieser Bereich vereinbart ist. Wir schauen, wer von außen auf Ihre Systeme zugreifen kann, ob die Rechte noch nötig sind und ob die Zugänge ausreichend abgesichert sind.</p></div>
+        </details>
+        <details class="sec-faq__item">
           <summary><h3 class="sec-faq__q">Wir haben schon einen IT-Dienstleister. Geht das trotzdem?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
           <div class="sec-faq__a"><p>Ja. Wir arbeiten gern ergänzend zu Ihrer internen IT oder Ihrem bestehenden Dienstleister, als Partner und nicht als Konkurrenz.</p></div>
         </details>
@@ -807,7 +910,7 @@ footer p:last-child { margin-top: 12px; }
         </details>
         <details class="sec-faq__item">
           <summary><h3 class="sec-faq__q">Wie vertraulich gehen Sie mit unseren Daten um?</h3><span class="sec-faq__icon" aria-hidden="true"></span></summary>
-          <div class="sec-faq__a"><p>Wo wir personenbezogene Daten in Ihrem Auftrag verarbeiten, schließen wir einen Auftragsverarbeitungsvertrag nach DSGVO, auf Wunsch auch eine gesonderte Vertraulichkeitsvereinbarung (NDA). Wir nutzen nur die Zugänge, die für die Aufgabe wirklich nötig sind.</p></div>
+          <div class="sec-faq__a"><p>Wo wir personenbezogene Daten in Ihrem Auftrag verarbeiten, schließen wir einen Auftragsverarbeitungsvertrag nach DSGVO, auf Wunsch auch eine gesonderte Vertraulichkeitsvereinbarung (NDA). Wir nutzen nur die Zugänge, die für die Aufgabe wirklich nötig sind. Technische Tests führen wir nur mit Ihrer schriftlichen Freigabe durch.</p></div>
         </details>
       </div>
     </div>
