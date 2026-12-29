@@ -664,7 +664,7 @@ footer p:last-child { margin-top: 12px; }
 /* sib.operate */
 .features { list-style: none; display: grid; grid-template-columns: repeat(2, max-content); gap: 12px 40px; margin-bottom: 40px; }
 .features li { position: relative; padding-left: 28px; font-size: 16px; line-height: 24px; font-weight: 500; color: #FFFFFF; }
-.features li::before { content: ""; position: absolute; left: 4px; top: 4px; width: 6px; height: 12px; border: solid #B6BDC9; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.features li::before { content: ""; position: absolute; left: 4px; top: 4px; width: 6px; height: 12px; border: solid var(--color-brand-teal); border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
 @media (max-width: 480px) { .features { grid-template-columns: 1fr; } }
 .contact-lines a { color: #FFFFFF; font-weight: 600; }
 .head{text-align:center;margin-bottom:48px}.head .section-subtitle{margin:0 auto}
@@ -690,18 +690,14 @@ footer p:last-child { margin-top: 12px; }
 @media (min-width: 400px) { .nb { white-space: nowrap; } }
 .stance { background: var(--color-brand-wordmark); color: #C9D2E3; }
 .stance h2 { color: #FFFFFF; }
-.stance__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
-.stance__grid > div > p:not(.eyebrow) { font-size: 17px; line-height: 27px; }
-.stance ul { list-style: none; display: grid; gap: 20px; }
-.stance li { padding-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,.14); }
-.stance li:last-child { border: 0; padding-bottom: 0; }
-.stance strong { display: block; color: #FFFFFF; font-size: 18px; }
-@media (max-width: 1024px) { .stance__grid { grid-template-columns: 1fr; gap: 40px; } }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 40px; counter-reset: s; list-style: none; }
 .flow li { counter-increment: s; }
 .flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #4B5563; color: #FFFFFF; font-weight: 700; }
 .flow p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
 .flow a { text-decoration: underline; }
+.stance .section-subtitle, .stance .flow p { color: #C9D2E3; }
+.stance .flow h3, .stance .flow a { color: #FFFFFF; }
+.stance .flow li::before { background: #B6BDC9; color: #17253F; }
 @media (max-width: 1024px) { .flow { grid-template-columns: 1fr; } }
 .person{display:flex;gap:48px;align-items:center;max-width:960px}.person img{border-radius:50%;width:160px;height:160px;object-fit:cover;flex:none}.person p:last-child{color:var(--text-secondary);font-size:17px}
 @media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
@@ -799,25 +795,10 @@ footer p:last-child { margin-top: 12px; }
     </div>
   </section>
 
-  <section class="stance" aria-labelledby="betreuung-title">
-    <div class="container stance__grid">
-      <div>
-        <p class="eyebrow eyebrow--inverse">Laufende Betreuung</p>
-        <h2 id="betreuung-title">Ein Ansprechpartner, der Ihre IT kennt.</h2>
-        <p>Sie erklären Ihre Situation nicht jedes Mal neu. Bei uns haben Sie einen festen, direkten Kontakt, im Alltag wie im Notfall.</p>
-      </div>
-      <ul>
-        <li><strong>Vertrag nach Bedarf.</strong> Umfang und Reaktionszeiten legen wir gemeinsam fest.</li>
-        <li><strong>Hilfe im Notfall.</strong> Kunden erreichen uns über eine eigene Notfallnummer.</li>
-        <li><strong>Zugriff nur mit Freigabe.</strong> Per Fernwartung schalten wir uns erst auf, wenn Sie zustimmen.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="umzug-title">
+  <section class="stance" aria-labelledby="umzug-title">
     <div class="container">
       <div class="head">
-        <p class="eyebrow">Cloud-Migration</p>
+        <p class="eyebrow eyebrow--inverse">Cloud-Migration</p>
         <h2 id="umzug-title">Der Umzug in die Cloud, gut vorbereitet.</h2>
         <p class="section-subtitle">Von und zu Microsoft 365 und Google Workspace. Auf Anfrage auch in private Cloud-Umgebungen wie Nextcloud oder OpenCloud.</p>
       </div>
