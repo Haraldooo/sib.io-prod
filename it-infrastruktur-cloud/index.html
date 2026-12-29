@@ -699,6 +699,12 @@ footer p:last-child { margin-top: 12px; }
 .stance .flow h3, .stance .flow a { color: #FFFFFF; }
 .stance .flow li::before { background: #B6BDC9; color: #17253F; }
 @media (max-width: 1024px) { .flow { grid-template-columns: 1fr; } }
+.questions { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 64px; }
+.questions li { display: flex; gap: 24px; align-items: flex-start; padding-block: 32px; border-top: 1px solid var(--border-default); }
+.questions .layers__icon { flex: none; }
+.questions p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
+@media (max-width: 1024px) { .questions { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .questions li { gap: 16px; padding-block: 24px; } }
 .person{display:flex;gap:48px;align-items:center;max-width:960px}.person img{border-radius:50%;width:160px;height:160px;object-fit:cover;flex:none}.person p:last-child{color:var(--text-secondary);font-size:17px}
 @media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
 .related h2{margin-bottom:32px}.related .topic-card span{font-size:14px;font-weight:700;color:var(--text-primary);display:flex;align-items:center;gap:8px}.related .topic-card span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
@@ -808,6 +814,21 @@ footer p:last-child { margin-top: 12px; }
         <li><h3>Umziehen</h3><p>Auf Wunsch beginnen wir mit einem kleinen Pilotbereich. Läuft dort alles, folgt der Rest.</p></li>
         <li><h3>Ankommen</h3><p>Wir betreuen die neue Umgebung und schulen Ihr Team über <a href="/schulungen/">sib.school</a>, damit sie auch genutzt wird.</p></li>
       </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="fragen-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow">Bestandsaufnahme</p>
+        <h2 id="fragen-title">Vier Fragen zu Ihrer IT.</h2>
+      </div>
+      <ul class="questions">
+        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 10h5a1 1 0 0 1 1 1v10M2 21h20M8 8h2M8 12h2M8 16h2"/></svg></span><div><h3>Wie ist Ihr Unternehmen heute aufgestellt?</h3><p>Von Hardware, Software und Cloud-Diensten bis hin zu Netzwerk, Standorten und Schnittstellen.</p></div></li>
+        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/><circle cx="12" cy="15" r="1.5"/></svg></span><div><h3>Was bremst, was trägt?</h3><p>Von Doppelungen, Insellösungen, Alter, Leistung und Auslastung der Hardware bis hin zu Arbeitsprozessen, Reibungsverlusten, Bandbreite, Lizenzen und Verträgen.</p></div></li>
+        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg></span><div><h3>Wie sieht die Infrastruktur aus?</h3><p>Von Cloud, Hybrid oder On-Premises bis hin zu Geräten, Services, Support, Tools und Skalierungskonzepten für neue Mitarbeitende.</p></div></li>
+        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4L3 10M3 5v5h5M4 13a8 8 0 0 0 14.3 4L21 14M21 19v-5h-5"/></svg></span><div><h3>Setzen Sie auf Modernisierung ohne Stillstand?</h3><p>Von Arbeitsumgebung, Systemen und Abläufen bis hin zu Schulungen, Updates, Wartung und Monitoring.</p></div></li>
+      </ul>
     </div>
   </section>
 
