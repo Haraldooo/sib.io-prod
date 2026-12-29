@@ -647,6 +647,8 @@ footer p:last-child { margin-top: 12px; }
 .check input{width:20px;height:20px;accent-color:#01B3C4;flex:none}
 .check label{display:flex;gap:12px;align-items:center;cursor:pointer;line-height:1.4}
 .check__result{margin-top:20px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);color:#C9D2E3;font-size:15px}
+.check__result:empty{border-top-color:transparent}
+.check__result::before{content:'\200b'}
 .stairs{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:end}
 .stairs li{background:var(--surface-raised);border:1px solid var(--border-default);border-top:4px solid #01B3C4;border-radius:12px;padding:28px 24px}
 .stairs li:nth-child(1){min-height:240px}.stairs li:nth-child(2){min-height:290px}.stairs li:nth-child(3){min-height:340px}.stairs li:nth-child(4){min-height:390px}
@@ -719,15 +721,16 @@ footer p:last-child { margin-top: 12px; }
         </div>
       </div>
       <aside class="panel">
-        <p class="panel__label">Können Sie fünfmal Ja sagen?</p>
+        <p class="panel__label">Haken Sie ab, was bei Ihnen zutrifft:</p>
         <ul class="check" aria-label="Selbstcheck">
-          <li><label><input type="checkbox">Alle Systeme erhalten regelmäßig Updates.</label></li>
-          <li><label><input type="checkbox">Jeder Zugang hat ein eigenes, starkes Passwort.</label></li>
           <li><label><input type="checkbox">Mehr-Faktor-Authentifizierung ist überall aktiv.</label></li>
+          <li><label><input type="checkbox">Alle Systeme erhalten regelmäßig Updates.</label></li>
           <li><label><input type="checkbox">Die Wiederherstellung aus dem Backup ist getestet.</label></li>
-          <li><label><input type="checkbox">Unser Team erkennt eine gute Phishing-Mail.</label></li>
+          <li><label><input type="checkbox">Die Zugänge bei einem On- oder Offboarding sind klar geregelt.</label></li>
+          <li><label><input type="checkbox">Im Notfall weiß jeder, was zu tun ist.</label></li>
+          <li><label><input type="checkbox">Unser Team erkennt eine täuschend echte Phishing-Mail.</label></li>
         </ul>
-        <p class="check__result" id="result" aria-live="polite">Haken Sie ab, was bei Ihnen zutrifft.</p>
+        <p class="check__result" id="result" aria-live="polite"></p>
       </aside>
     </div>
   </section>
@@ -829,8 +832,7 @@ footer p:last-child { margin-top: 12px; }
 </main>
 <script>
 const b=[...document.querySelectorAll('.check input')],r=document.getElementById('result');
-b.forEach(x=>x.addEventListener('change',()=>{const n=b.filter(i=>i.checked).length;
-r.textContent=n===5?'Stark. Ein Check von außen schadet trotzdem nicht.':n===0?'Haken Sie ab, was bei Ihnen zutrifft.':(5-n===1?'Ein Punkt ist':(5-n)+' Punkte sind')+' noch offen. Genau dort setzt der Check an.'}));
+b.forEach(x=>x.addEventListener('change',()=>{r.textContent=b.every(i=>i.checked)?'Stark. Ein Check von außen schadet trotzdem nicht.':'';}));
 </script>
 
 <footer>
