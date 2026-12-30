@@ -781,11 +781,6 @@ footer p:last-child { margin-top: 12px; }
 @media (max-width: 900px) { .offer ul { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .offer li { padding-block: 16px; font-size: 22px; line-height: 30px; } }
 @media (min-width: 1100px) { .offer ul { grid-template-columns: repeat(3, 1fr); column-gap: 48px; } .offer li { font-size: 24px; line-height: 32px; } }
-.flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 40px; counter-reset: s; list-style: none; }
-.flow li { counter-increment: s; }
-.flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #FFD732; color: #17253F; font-weight: 700; }
-.flow p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
-@media (max-width: 1024px) { .flow { grid-template-columns: 1fr; } }
 .people { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 40px 96px; }
 .people .person { gap: 28px; }
 .people .person img { width: 128px; height: 128px; }
@@ -938,21 +933,6 @@ footer p:last-child { margin-top: 12px; }
         <li><strong>KI, wo sie hilft.</strong> Wir binden KI dort ein, wo sie Ihnen Arbeit abnimmt oder Ihren Kunden nützt.</li>
         <li><strong>Ehrlich bei Spezialthemen.</strong> Braucht es eine spezialisierte Agentur, empfehlen wir Partner, mit denen wir seit Jahren gute Erfahrungen machen.</li>
       </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="ablauf-title">
-    <div class="container">
-      <div class="head">
-        <p class="eyebrow">So gehen wir vor</p>
-        <h2 id="ablauf-title">Erst zuhören, dann gestalten.</h2>
-        <p class="section-subtitle">Ihre Stärken sind schon da. Wir machen sie sichtbar.</p>
-      </div>
-      <ol class="flow">
-        <li><h3>Strategie entwickeln</h3><p>Wen möchten Sie erreichen, und was macht Sie aus? Daraus leiten wir Botschaften, Kanäle und Ziele ab.</p></li>
-        <li><h3>Umsetzen</h3><p>Wir starten mit der Maßnahme, die am meisten bringt, zum Beispiel einer neuen Website oder einer einzelnen Landingpage.</p></li>
-        <li><h3>Messen und verbessern</h3><p>Wir werten aus, was ankommt, und entwickeln Ihren Auftritt Schritt für Schritt weiter.</p></li>
-      </ol>
     </div>
   </section>
 
