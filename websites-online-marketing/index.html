@@ -755,15 +755,14 @@ footer p:last-child { margin-top: 12px; }
 @media (max-width: 1024px) { .reach__base { grid-template-columns: 1fr; } }
 @media (max-width: 768px) { .reach { grid-template-columns: 1fr; } }
 @media (min-width: 400px) { .nb { white-space: nowrap; } }
-.window { background: var(--surface-raised); }
-.window__grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 64px; align-items: center; }
-.window p { font-size: 17px; line-height: 27px; color: var(--text-secondary); max-width: 62ch; }
-.window .window__key { margin-top: 24px; padding-left: 20px; border-left: 4px solid var(--color-brand-yellow); font-size: 20px; line-height: 30px; font-weight: 600; color: var(--text-primary); }
-.window ul { list-style: none; }
-.window li { padding-block: 14px; border-bottom: 1px solid var(--border-default); font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -0.5px; color: var(--text-primary); }
-.window li:last-child { border: 0; }
-@media (max-width: 1024px) { .window__grid { grid-template-columns: 1fr; gap: 32px; } }
-@media (max-width: 640px) { .window li { padding-block: 10px; font-size: 24px; line-height: 32px; } }
+.window { background: var(--surface-raised); text-align: center; }
+.window__mark { margin-bottom: 32px; color: var(--color-brand-yellow); font-size: 200px; line-height: .8; font-weight: 800; letter-spacing: -9px; }
+.window p { max-width: 720px; margin-inline: auto; font-size: 17px; line-height: 27px; color: var(--text-secondary); }
+.window .window__key { max-width: 640px; margin-top: 24px; font-size: 20px; line-height: 30px; font-weight: 600; color: var(--text-primary); text-wrap: balance; }
+.window ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); max-width: 900px; margin: 48px auto 0; }
+.window li { padding: 4px 16px; font-size: 28px; line-height: 36px; font-weight: 700; letter-spacing: -0.5px; color: var(--text-primary); }
+.window li + li { border-left: 2px solid var(--color-brand-yellow); }
+@media (max-width: 640px) { .window__mark { margin-bottom: 20px; font-size: 130px; letter-spacing: -6px; } .window li { padding: 2px 6px; font-size: 18px; line-height: 28px; } }
 @media (max-width: 400px) { .amp-hero .cta-btn { white-space: normal; } }
 .stance { background: var(--color-brand-wordmark); color: #C9D2E3; }
 .stance h2 { color: #FFFFFF; }
@@ -876,12 +875,11 @@ footer p:last-child { margin-top: 12px; }
   </section>
 
   <section class="window" aria-labelledby="schaufenster-title">
-    <div class="container window__grid">
-      <div>
-        <h2 id="schaufenster-title">Ihr digitales Schaufenster, rund um die Uhr geöffnet</h2>
-        <p>Bevor jemand anruft, macht man sich ein Bild von Ihrem Unternehmen. Man googelt, fragt einen KI-Chatbot und schaut auf Ihre Website. Nebenbei prägen auch Beiträge in Social Media diesen Eindruck, oft ganz unbewusst.</p>
-        <p class="window__key">Fehlen Sie an einer dieser Stellen, geht die Anfrage oft an jemand anderen. Meist erfahren Sie davon nie.</p>
-      </div>
+    <div class="container">
+      <div class="window__mark" aria-hidden="true">24/7</div>
+      <h2 id="schaufenster-title">Ihr digitales Schaufenster, rund um die Uhr geöffnet</h2>
+      <p>Bevor jemand anruft, macht man sich ein Bild von Ihrem Unternehmen. Man googelt, fragt einen KI-Chatbot und schaut auf Ihre Website. Nebenbei prägen auch Beiträge in Social Media diesen Eindruck, oft ganz unbewusst.</p>
+      <p class="window__key">Fehlen Sie an einer dieser Stellen, geht die Anfrage oft an jemand anderen. Meist erfahren Sie davon nie.</p>
       <ul aria-label="Was dabei zählt">
         <li>Wirkung</li>
         <li>Vertrauen</li>
