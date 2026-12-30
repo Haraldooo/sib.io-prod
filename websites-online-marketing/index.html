@@ -739,7 +739,7 @@ footer p:last-child { margin-top: 12px; }
 .check__result:not(:empty) { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); color: #FFFFFF; font-size: 16px; line-height: 24px; font-weight: 600; }
 .check__link:not([hidden]) { display: inline-block; margin-top: 12px; color: var(--color-brand-yellow); font-size: 16px; line-height: 24px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 .check label { display: flex; gap: 12px; align-items: center; cursor: pointer; line-height: 1.4; }
-.reach { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
+.reach { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; }
 .reach article { background: var(--surface-raised); border: 1px solid var(--border-default); border-top: 4px solid var(--color-brand-yellow); border-radius: var(--radius-lg); padding: 32px; }
 .reach h3 { font-size: 24px; line-height: 32px; }
 .reach article > p { margin: 8px 0 20px; color: var(--text-secondary); }
@@ -749,8 +749,10 @@ footer p:last-child { margin-top: 12px; }
 .reach dd { font-size: 15px; line-height: 23px; color: var(--text-secondary); }
 .reach__base { margin-top: 24px; display: grid; grid-template-columns: 1fr 2fr; gap: 8px 24px; align-items: center; padding: 28px 32px; border-radius: var(--radius-lg); background: var(--color-brand-yellow); color: #17253F; }
 .reach__base h3 { color: #17253F; }
+.reach__base a { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
 .reach__base p { font-size: 16px; line-height: 25px; }
-@media (max-width: 1024px) { .reach, .reach__base { grid-template-columns: 1fr; } }
+@media (max-width: 1024px) { .reach__base { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .reach { grid-template-columns: 1fr; } }
 @media (min-width: 400px) { .nb { white-space: nowrap; } }
 .stance { background: var(--color-brand-wordmark); color: #C9D2E3; }
 .stance h2 { color: #FFFFFF; }
@@ -864,17 +866,19 @@ footer p:last-child { margin-top: 12px; }
   <section id="leistungen" aria-labelledby="leistungen-title">
     <div class="container">
       <div class="head">
-        <p class="eyebrow">Was wir umsetzen</p>
-        <h2 id="leistungen-title">Gefunden werden, überzeugen, in Kontakt bleiben.</h2>
-        <p class="section-subtitle">Nicht jedes Unternehmen braucht jeden Kanal. Wir wählen mit Ihnen aus, was Ihre Kunden wirklich erreicht.</p>
+        <p class="eyebrow">Unsere Leistungen</p>
+        <h2 id="leistungen-title">Vom ersten Suchbegriff bis zur Kontaktaufnahme.</h2>
+        <p class="section-subtitle">Gerne wählen wir mit Ihnen zusammen aus, welches Setup am besten zu Ihnen passt und welche Maßnahmen Ihre Kunden wirklich erreichen.</p>
       </div>
       <div class="reach">
         <article>
           <h3>Gefunden werden</h3>
           <p>Dort sichtbar sein, wo Ihre Kunden suchen.</p>
           <dl>
-            <div><dt>Suchmaschinenoptimierung</dt><dd>Klare Struktur, gute Inhalte und saubere Technik.</dd></div>
-            <div><dt>Anzeigen</dt><dd>Gezielt werben, mit Blick auf Budget und Ergebnis.</dd></div>
+            <div><dt>GEO</dt><dd>Wir helfen Ihnen, dass ChatGPT, Gemini &amp; Co. Ihr Unternehmen in ihren KI-Antworten erwähnen oder empfehlen und als Quelle nennen können.</dd></div>
+            <div><dt>SEO</dt><dd>Wir sorgen dafür, dass Ihre Seiten bei den Suchanfragen Ihrer Kunden besser gefunden werden.</dd></div>
+            <div><dt>Google Business Profil</dt><dd>Wir stellen sicher, dass Sie ein repräsentatives Bild abgeben und damit bei Google oder Google Maps überzeugen.</dd></div>
+            <div><dt>Anzeigen</dt><dd>Wir helfen Ihnen, durch Anzeigen mehr Reichweite mit klarem Budget zu erzeugen.</dd></div>
           </dl>
         </article>
         <article>
@@ -882,21 +886,14 @@ footer p:last-child { margin-top: 12px; }
           <p>Aus Besuchern werden Anfragen und Bestellungen.</p>
           <dl>
             <div><dt>Websites und Landingpages</dt><dd>Verständlich, schnell und von Anfang an barrierearm.</dd></div>
-            <div><dt>Online-Shops</dt><dd>Vom ersten Produkt bis zur Anbindung an Ihre Systeme.</dd></div>
-          </dl>
-        </article>
-        <article>
-          <h3>In Kontakt bleiben</h3>
-          <p>Kunden erinnern sich an Sie, wenn es darauf ankommt.</p>
-          <dl>
-            <div><dt>Social Media</dt><dd>Auf den Kanälen, die zu Ihnen und Ihrer Zielgruppe passen.</dd></div>
-            <div><dt>Webinare</dt><dd>Wissen teilen und mit Ihren Kunden ins Gespräch kommen.</dd></div>
+            <div><dt>Online-Shops</dt><dd>Auf Wunsch angebunden an Warenwirtschaft und bestehende Systeme.</dd></div>
+            <div><dt>Webinare</dt><dd>Ihr Fachwissen, so erklärt, dass Kunden es sofort verstehen.</dd></div>
           </dl>
         </article>
       </div>
       <div class="reach__base">
-        <h3>Und immer: messbar</h3>
-        <p>Wir legen vorab gemeinsam fest, woran wir Erfolg erkennen. So sehen Sie, was wirkt und was Sie sich sparen können.</p>
+        <h3>Workshops &amp; Schulungen</h3>
+        <p>Wir zeigen Ihrem Team, wie es Website, Social Media und KI-Tools selbst sicher nutzt. Vor Ort oder online. <a href="/schulungen/">Zu den Schulungen</a></p>
       </div>
     </div>
   </section>
@@ -933,7 +930,7 @@ footer p:last-child { margin-top: 12px; }
 
   <section class="offer" aria-labelledby="angebot-title">
     <div class="container">
-      <p class="eyebrow">Unsere Leistungen</p>
+      <p class="eyebrow">Auf einen Blick</p>
       <h2 id="angebot-title">Das machen wir für Sie.</h2>
       <ul>
         <li>Website entwickeln</li>
