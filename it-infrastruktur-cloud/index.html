@@ -360,18 +360,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Was kostet die laufende IT-Betreuung?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "<p>Das hängt davon ab, was wir für Sie betreuen und wie schnell wir reagieren sollen. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p>"
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Wie verschaffen Sie sich einen Überblick über unsere IT?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "<p>Am Anfang steht eine Bestandsaufnahme. Wir schauen uns an, wie Ihr Unternehmen heute aufgestellt ist: von Hardware, Software und Cloud-Diensten bis hin zu Netzwerk, Standorten und Schnittstellen. Den Ist-Zustand dokumentieren wir.</p>"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was kostet die laufende IT-Betreuung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "<p>Das hängt davon ab, was wir für Sie betreuen und wie schnell wir reagieren sollen. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p>"
           }
         },
         {
@@ -733,7 +733,7 @@ footer p:last-child { margin-top: 12px; }
 @media (max-width: 1024px) { .flow { grid-template-columns: 1fr; } }
 .questions { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 64px; }
 .questions li { display: flex; gap: 24px; align-items: flex-start; padding-block: 32px; border-top: 1px solid var(--border-default); }
-.questions .layers__icon { flex: none; }
+.questions .layers__icon { flex: none; font-size: 22px; font-weight: 700; }
 .questions p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
 @media (max-width: 1024px) { .questions { grid-template-columns: 1fr; } }
 @media (max-width: 760px) { .questions li { gap: 16px; padding-block: 24px; } }
@@ -855,12 +855,12 @@ footer p:last-child { margin-top: 12px; }
         <p class="eyebrow">Bestandsaufnahme</p>
         <h2 id="fragen-title">Vier Fragen zu Ihrer IT.</h2>
       </div>
-      <ul class="questions">
-        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 10h5a1 1 0 0 1 1 1v10M2 21h20M8 8h2M8 12h2M8 16h2"/></svg></span><div><h3>Wie ist Ihr Unternehmen heute aufgestellt?</h3><p>Von Hardware, Software und Cloud-Diensten bis hin zu Netzwerk, Standorten und Schnittstellen.</p></div></li>
-        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a9 9 0 1 1 16 0M12 14l4-5"/><circle cx="12" cy="15" r="1.5"/></svg></span><div><h3>Was bremst, was trägt?</h3><p>Von Doppelungen, Insellösungen, Alter, Leistung und Auslastung der Hardware bis hin zu Arbeitsprozessen, Reibungsverlusten, Bandbreite, Lizenzen und Verträgen.</p></div></li>
-        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12.5l9 5 9-5M3 17l9 5 9-5"/></svg></span><div><h3>Wie sieht die Infrastruktur aus?</h3><p>Von Cloud, Hybrid oder On-Premises bis hin zu Geräten, Services, Support, Tools und Skalierungskonzepten für neue Mitarbeitende.</p></div></li>
-        <li><span class="layers__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4L3 10M3 5v5h5M4 13a8 8 0 0 0 14.3 4L21 14M21 19v-5h-5"/></svg></span><div><h3>Setzen Sie auf Modernisierung ohne Stillstand?</h3><p>Von Arbeitsumgebung, Systemen und Abläufen bis hin zu Schulungen, Updates, Wartung und Monitoring.</p></div></li>
-      </ul>
+      <ol class="questions">
+        <li><span class="layers__icon" aria-hidden="true">1</span><div><h3>Wie ist Ihr Unternehmen heute aufgestellt?</h3><p>Von Hardware, Software und Cloud-Diensten bis hin zu Netzwerk, Standorten und Schnittstellen.</p></div></li>
+        <li><span class="layers__icon" aria-hidden="true">2</span><div><h3>Was bremst, was trägt?</h3><p>Von Doppelungen, Insellösungen, Alter, Leistung und Auslastung der Hardware bis hin zu Arbeitsprozessen, Reibungsverlusten, Bandbreite, Lizenzen und Verträgen.</p></div></li>
+        <li><span class="layers__icon" aria-hidden="true">3</span><div><h3>Wie sieht die Infrastruktur aus?</h3><p>Von Cloud, Hybrid oder On-Premises bis hin zu Geräten, Services, Support, Tools und Skalierungskonzepten für neue Mitarbeitende.</p></div></li>
+        <li><span class="layers__icon" aria-hidden="true">4</span><div><h3>Setzen Sie auf Modernisierung ohne Stillstand?</h3><p>Von Arbeitsumgebung, Systemen und Abläufen bis hin zu Schulungen, Updates, Wartung und Monitoring.</p></div></li>
+      </ol>
     </div>
   </section>
 
@@ -885,12 +885,12 @@ footer p:last-child { margin-top: 12px; }
       <h2 class="eyebrow">FAQ</h2>
       <div>
         <details class="ope-faq__item" open>
-          <summary><h3 class="ope-faq__q">Was kostet die laufende IT-Betreuung?</h3><span class="ope-faq__icon" aria-hidden="true"></span></summary>
-          <div class="ope-faq__a"><p>Das hängt davon ab, was wir für Sie betreuen und wie schnell wir reagieren sollen. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p></div>
-        </details>
-        <details class="ope-faq__item">
           <summary><h3 class="ope-faq__q">Wie verschaffen Sie sich einen Überblick über unsere IT?</h3><span class="ope-faq__icon" aria-hidden="true"></span></summary>
           <div class="ope-faq__a"><p>Am Anfang steht eine Bestandsaufnahme. Wir schauen uns an, wie Ihr Unternehmen heute aufgestellt ist: von Hardware, Software und Cloud-Diensten bis hin zu Netzwerk, Standorten und Schnittstellen. Den Ist-Zustand dokumentieren wir.</p></div>
+        </details>
+        <details class="ope-faq__item">
+          <summary><h3 class="ope-faq__q">Was kostet die laufende IT-Betreuung?</h3><span class="ope-faq__icon" aria-hidden="true"></span></summary>
+          <div class="ope-faq__a"><p>Das hängt davon ab, was wir für Sie betreuen und wie schnell wir reagieren sollen. Im kostenlosen Erstgespräch klären wir Ihren Bedarf, und Sie erhalten anschließend ein transparentes Angebot, bevor Kosten entstehen.</p></div>
         </details>
         <details class="ope-faq__item">
           <summary><h3 class="ope-faq__q">Woran liegt es, wenn die IT unsere Abläufe ausbremst?</h3><span class="ope-faq__icon" aria-hidden="true"></span></summary>
