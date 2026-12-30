@@ -787,11 +787,11 @@ footer p:last-child { margin-top: 12px; }
 .flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #FFD732; color: #17253F; font-weight: 700; }
 .flow p { margin-top: 8px; font-size: 16px; line-height: 25px; color: var(--text-secondary); }
 @media (max-width: 1024px) { .flow { grid-template-columns: 1fr; } }
-.people { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; }
+.people { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 40px 96px; }
 .people .person { gap: 28px; }
 .people .person img { width: 128px; height: 128px; }
 .people h3 { font-size: 24px; line-height: 32px; }
-@media (max-width: 900px) { .people { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .people { grid-template-columns: auto; } }
 @media (max-width: 640px) { .people .person { flex-direction: row; align-items: center; gap: 20px; } .people .person img { width: 88px; height: 88px; } }
 .person{display:flex;gap:48px;align-items:center;max-width:960px}.person img{border-radius:50%;width:160px;height:160px;object-fit:cover;flex:none}.person p:last-child{color:var(--text-secondary);font-size:17px}
 @media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
@@ -959,6 +959,19 @@ footer p:last-child { margin-top: 12px; }
     </div>
   </section>
 
+  <section aria-labelledby="team-title">
+    <div class="container">
+      <div class="head">
+        <p class="eyebrow">Ihr Team</p>
+        <h2 id="team-title">Diese Köpfe stehen hinter sib.amplify.</h2>
+      </div>
+      <div class="people">
+        <div class="person"><img src="/assets/eva-maria-kast.jpg" srcset="/assets/eva-maria-kast.jpg 1x, /assets/eva-maria-kast-2x.jpg 2x" loading="lazy" alt="Eva-Maria Kast" width="128" height="128"><div><h3>Eva-Maria Kast</h3><p>IT- &amp; Marketing Consultant</p></div></div>
+        <div class="person"><img src="/assets/onenkala.jpg" srcset="/assets/onenkala.jpg 1x, /assets/onenkala-2x.jpg 2x" loading="lazy" alt="Dr. Onenkala Küchle" width="128" height="128"><div><h3>Dr. Onenkala Küchle</h3><p>Customer Marketing</p></div></div>
+      </div>
+    </div>
+  </section>
+
   <section class="offer" aria-labelledby="angebot-title">
     <div class="container">
       <p class="eyebrow">Auf einen Blick</p>
@@ -974,17 +987,6 @@ footer p:last-child { margin-top: 12px; }
         <li>Google Business Profil</li>
         <li>KI-Tools entwickeln</li>
       </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="team-title">
-    <div class="container">
-      <p class="eyebrow">Ihr Team</p>
-      <h2 id="team-title" style="margin-bottom:40px">Diese Köpfe stehen hinter sib.amplify.</h2>
-      <div class="people">
-        <div class="person"><img src="/assets/eva-maria-kast.jpg" srcset="/assets/eva-maria-kast.jpg 1x, /assets/eva-maria-kast-2x.jpg 2x" loading="lazy" alt="Eva-Maria Kast" width="128" height="128"><div><h3>Eva-Maria Kast</h3><p>IT- &amp; Marketing Consultant</p></div></div>
-        <div class="person"><img src="/assets/onenkala.jpg" srcset="/assets/onenkala.jpg 1x, /assets/onenkala-2x.jpg 2x" loading="lazy" alt="Dr. Onenkala Küchle" width="128" height="128"><div><h3>Dr. Onenkala Küchle</h3><p>Customer Marketing</p></div></div>
-      </div>
     </div>
   </section>
 
