@@ -728,6 +728,7 @@ footer p:last-child { margin-top: 12px; }
 .contact-lines a { color: #FFFFFF; font-weight: 600; }
 .head{text-align:center;margin-bottom:48px}.head .section-subtitle{margin:0 auto}
 .check input { width: 20px; height: 20px; accent-color: #FFD732; flex: none; }
+.check__result:not(:empty) { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); color: #FFFFFF; font-size: 16px; line-height: 24px; font-weight: 600; }
 .check label { display: flex; gap: 12px; align-items: center; cursor: pointer; line-height: 1.4; }
 .reach { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
 .reach article { background: var(--surface-raised); border: 1px solid var(--border-default); border-top: 4px solid var(--color-brand-yellow); border-radius: var(--radius-lg); padding: 32px; }
@@ -834,12 +835,13 @@ footer p:last-child { margin-top: 12px; }
       <aside class="panel">
         <p class="panel__label">Wie gut ist Ihr Auftritt?</p>
         <ul class="check" aria-label="Selbstcheck">
-          <li><label><input type="checkbox">Wir werden auch ohne unseren Namen gefunden.</label></li>
-          <li><label><input type="checkbox">Man versteht sofort, was wir anbieten.</label></li>
+          <li><label><input type="checkbox">ChatGPT &amp; Co. nennen uns, wenn jemand nach unserer Leistung fragt.</label></li>
+          <li><label><input type="checkbox">Auf unserer Website versteht man sofort, was wir anbieten.</label></li>
           <li><label><input type="checkbox">Die Website funktioniert gut auf dem Smartphone.</label></li>
           <li><label><input type="checkbox">Eine Anfrage ist mit wenigen Klicks gestellt.</label></li>
-          <li><label><input type="checkbox">Wir wissen, woher unsere Anfragen kommen.</label></li>
+          <li><label><input type="checkbox">Man findet uns bei Google auch ohne unseren Firmennamen.</label></li>
         </ul>
+        <p class="check__result" id="result" aria-live="polite"></p>
       </aside>
     </div>
   </section>
@@ -1003,6 +1005,12 @@ footer p:last-child { margin-top: 12px; }
     </div></div>
   </section>
 </main>
+<script>
+const boxes=[...document.querySelectorAll('.check input')],result=document.getElementById('result');
+const update=()=>{result.textContent=boxes.every(b=>b.checked)?'Stark! Möchten Sie mit uns darüber sprechen, wie Sie den Vorsprung halten können?':'';};
+boxes.forEach(b=>b.addEventListener('change',update));
+window.addEventListener('pageshow',update);
+</script>
 
 <footer>
   <div class="container">
