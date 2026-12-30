@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Websites &amp; Online-Marketing | sib.amplify | sib.io Ulm</title>
-<meta name="description" content="Websites, Online-Shops, Apps, KI-Tools, SEO, GEO, Anzeigen, Webinare und Social Media: Strategie und Umsetzung für den Mittelstand aus Ulm.">
+<title>Digitales Marketing aus Ulm: Websites, GEO, Social Media</title>
+<meta name="description" content="Websites, SEO, GEO, Google Business Profil und LinkedIn aus einer Hand. sib.io macht Mittelständler sichtbar. Jetzt Erstgespräch vereinbaren.">
 <meta name="theme-color" content="#17253F">
 <link rel="canonical" href="https://sib.io/websites-online-marketing/">
 
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="sib.io">
 <meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Digitale Außenwirkung, die verstärkt, was Sie schon sind | sib.amplify">
-<meta property="og:description" content="Websites, Online-Shops, Apps, KI-Tools, SEO, GEO, Anzeigen, Webinare und Social Media: Strategie und Umsetzung für den Mittelstand aus Ulm.">
+<meta property="og:description" content="Websites, SEO, GEO, Google Business Profil und LinkedIn aus einer Hand. sib.io macht Mittelständler sichtbar. Jetzt Erstgespräch vereinbaren.">
 <meta property="og:image" content="https://sib.io/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -229,7 +229,7 @@
       "name": "sib.amplify",
       "serviceType": "Websites & Online-Marketing",
       "url": "https://sib.io/websites-online-marketing/",
-      "description": "Websites, Online-Shops, Apps, KI-Tools, SEO, GEO, Anzeigen, Webinare und Social Media: Strategie und Umsetzung für den Mittelstand aus Ulm.",
+      "description": "Websites, SEO, GEO, Google Business Profil und LinkedIn aus einer Hand. sib.io macht Mittelständler sichtbar. Jetzt Erstgespräch vereinbaren.",
       "provider": {
         "@id": "https://sib.io/#organization"
       },
@@ -339,6 +339,14 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
+              "name": "Google Business Profil",
+              "description": "Einrichtung und Pflege des Unternehmensprofils bei Google."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
               "name": "KI-Tools",
               "description": "Entwicklung von KI-Tools."
             }
@@ -368,8 +376,8 @@
       "@type": "WebPage",
       "@id": "https://sib.io/websites-online-marketing/#webpage",
       "url": "https://sib.io/websites-online-marketing/",
-      "name": "Websites & Online-Marketing | sib.amplify | sib.io Ulm",
-      "description": "Websites, Online-Shops, Apps, KI-Tools, SEO, GEO, Anzeigen, Webinare und Social Media: Strategie und Umsetzung für den Mittelstand aus Ulm.",
+      "name": "Digitales Marketing aus Ulm: Websites, GEO, Social Media",
+      "description": "Websites, SEO, GEO, Google Business Profil und LinkedIn aus einer Hand. sib.io macht Mittelständler sichtbar. Jetzt Erstgespräch vereinbaren.",
       "inLanguage": "de-DE",
       "isPartOf": {
         "@id": "https://sib.io/#website"
@@ -729,6 +737,7 @@ footer p:last-child { margin-top: 12px; }
 .head{text-align:center;margin-bottom:48px}.head .section-subtitle{margin:0 auto}
 .check input { width: 20px; height: 20px; accent-color: #FFD732; flex: none; }
 .check__result:not(:empty) { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.14); color: #FFFFFF; font-size: 16px; line-height: 24px; font-weight: 600; }
+.check__link:not([hidden]) { display: inline-block; margin-top: 12px; color: var(--color-brand-yellow); font-size: 16px; line-height: 24px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 .check label { display: flex; gap: 12px; align-items: center; cursor: pointer; line-height: 1.4; }
 .reach { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
 .reach article { background: var(--surface-raised); border: 1px solid var(--border-default); border-top: 4px solid var(--color-brand-yellow); border-radius: var(--radius-lg); padding: 32px; }
@@ -759,6 +768,7 @@ footer p:last-child { margin-top: 12px; }
 .offer li span { display: block; font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: 0; }
 @media (max-width: 900px) { .offer ul { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .offer li { padding-block: 16px; font-size: 22px; line-height: 30px; } }
+@media (min-width: 1100px) { .offer ul { grid-template-columns: repeat(3, 1fr); column-gap: 48px; } .offer li { font-size: 24px; line-height: 32px; } }
 .flow { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 40px; counter-reset: s; list-style: none; }
 .flow li { counter-increment: s; }
 .flow li::before { content: counter(s); display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 16px; border-radius: 50%; background: #FFD732; color: #17253F; font-weight: 700; }
@@ -842,6 +852,7 @@ footer p:last-child { margin-top: 12px; }
           <li><label><input type="checkbox">Man findet uns bei Google auch ohne unseren Firmennamen.</label></li>
         </ul>
         <p class="check__result" id="result" aria-live="polite"></p>
+        <a class="check__link" id="result-link" href="#kontakt" hidden>Gespräch vereinbaren</a>
       </aside>
     </div>
   </section>
@@ -926,8 +937,9 @@ footer p:last-child { margin-top: 12px; }
         <li>Apps entwickeln</li>
         <li>Agentic-AI-Readiness-Setup <span>Formulare, E-Commerce</span></li>
         <li>Webinar-Setup</li>
-        <li>Social-Media-Marketing</li>
+        <li>Social-Media-Marketing <span>z. B. LinkedIn</span></li>
         <li>GEO <span>Generative Engine Optimization</span></li>
+        <li>Google Business Profil</li>
         <li>KI-Tools entwickeln</li>
       </ul>
     </div>
@@ -1006,8 +1018,8 @@ footer p:last-child { margin-top: 12px; }
   </section>
 </main>
 <script>
-const boxes=[...document.querySelectorAll('.check input')],result=document.getElementById('result');
-const update=()=>{result.textContent=boxes.every(b=>b.checked)?'Stark! Möchten Sie mit uns darüber sprechen, wie Sie den Vorsprung halten können?':'';};
+const boxes=[...document.querySelectorAll('.check input')],result=document.getElementById('result'),link=document.getElementById('result-link');
+const update=()=>{const all=boxes.every(b=>b.checked);link.hidden=!all;result.textContent=all?'Stark! Möchten Sie mit uns darüber sprechen, wie Sie den Vorsprung halten können?':'';};
 boxes.forEach(b=>b.addEventListener('change',update));
 window.addEventListener('pageshow',update);
 </script>
