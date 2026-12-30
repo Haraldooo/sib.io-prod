@@ -784,6 +784,10 @@ footer p:last-child { margin-top: 12px; }
 @media(max-width:640px){.person{flex-direction:column;align-items:flex-start;gap:24px}}
 .related h2{margin-bottom:32px}.related .topic-card span{font-size:14px;font-weight:700;color:var(--text-primary);display:flex;align-items:center;gap:8px}.related .topic-card span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
 .related .topic-card:hover{opacity:1}
+.sources { padding-block: 0 32px; background-color: var(--surface-raised); font-size: 13px; line-height: 20px; color: var(--text-muted); }
+.sources summary { width: fit-content; padding-block: 8px; cursor: pointer; }
+.sources ul { list-style: none; display: grid; gap: 8px; margin-block: 8px 12px; }
+.sources a { color: inherit; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 /* Helleres Blau im Dark Mode, damit Eyebrows und Links lesbar bleiben */
 @media (prefers-color-scheme: dark) { :root { --color-brand-blue: #9BA3E8; } .person p:last-child { color: var(--text-secondary); } }
 </style>
@@ -1015,6 +1019,22 @@ footer p:last-child { margin-top: 12px; }
       <a class="topic-card" style="--c:#3B4496" href="/it-beratung-digitalisierung/"><span>sib.consult</span><h3>IT-Beratung</h3><p>Die richtigen IT-Entscheidungen, bevor Geld fließt.</p></a>
       <a class="topic-card" style="--c:#01B3C4" href="/it-sicherheit-cyber-security/"><span>sib.secure</span><h3>IT-Sicherheit</h3><p>Schutz für Ihre Systeme und die Daten Ihrer Kunden.</p></a>
     </div></div>
+  </section>
+
+  <section class="sources" aria-label="Quellennachweise">
+    <div class="container">
+      <details>
+        <summary>Quellennachweise</summary>
+        <ul>
+          <li>GEO und SEO: Google Search Central, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer" lang="en">Google’s Guide to Optimizing for Generative AI Features on Google Search</a></li>
+          <li>Begriff GEO: Aggarwal et al., KDD 2024, <a href="https://arxiv.org/abs/2311.09735" target="_blank" rel="noopener noreferrer" lang="en">GEO: Generative Engine Optimization</a></li>
+          <li>Platzierung in ChatGPT: OpenAI Help Center, <a href="https://help.openai.com/en/articles/12627856" target="_blank" rel="noopener noreferrer" lang="en">Publishers and Developers – FAQ</a></li>
+          <li>Platzierung bei Google: Google Search Central, <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener noreferrer" lang="en">Do You Need an SEO?</a></li>
+          <li>Google Business Profil: Google Business Profile Help, <a href="https://support.google.com/business/answer/13763036" target="_blank" rel="noopener noreferrer" lang="en">Business eligibility and ownership guidelines</a></li>
+        </ul>
+        <p>Externe Links, teils auf Englisch. Stand: Dezember 2026.</p>
+      </details>
+    </div>
   </section>
 </main>
 <script>
